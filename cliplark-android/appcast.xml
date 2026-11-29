@@ -3,6 +3,22 @@
   <channel>
     <title>Cliplark</title>
     <item>
+      <title>Cliplark 0.2.1</title>
+      <pubDate>Sun, 29 Nov 2026 21:12:13 -0000</pubDate>
+      <sparkle:version>141</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.2.1 · 2026-11-29
+Изменено:
+• Уведомление о присланном с Mac теперь тихое: без звука и без плашки сверху, просто лежит в шторке — телефон и так показывает, что буфер изменился. Плашку можно вернуть: Настройки → «Плашка сверху».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.2.1 · 2026-11-29
+Changed:
+• The notification about what the Mac sends is quiet now: no sound and no banner on top, it just sits in the shade — the phone already shows that the clipboard changed. To get the banner back: Settings → «Banner on top».
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/cliplark-android-0.2.1/Cliplark-0.2.1.apk" length="4188194" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="3bbb0d7ec7d6663e6b271d6325bea31009531d7145adb0dfa1a5b566a451b8eb"/>
+    </item>
+    <item>
       <title>Cliplark 0.2.0</title>
       <pubDate>Sun, 29 Nov 2026 18:57:37 -0000</pubDate>
       <sparkle:version>134</sparkle:version>
