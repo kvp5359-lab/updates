@@ -3,6 +3,32 @@
   <channel>
     <title>Привычки</title>
     <item>
+      <title>Привычки 0.7.1</title>
+      <pubDate>Sun, 29 Nov 2026 18:41:45 -0000</pubDate>
+      <sparkle:version>63</sparkle:version>
+      <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.1 · 2026-11-29
+Добавлено:
+• Долгое нажатие на значок приложения: «Новое дело», «Новая привычка», «Новая покупка» — сразу открывается форма нужного вида.
+Изменено:
+• В карточке дела «Когда» теперь сразу под названием, а время и длительность — в том же блоке. Выбора «Когда-нибудь» там больше нет.
+• Кнопка в «Когда-нибудь» теперь называется «Когда», стала серой и не отвлекает от самих дел.
+• В деле кнопки «Сохранить» и «Удалить» теперь всегда внизу экрана, листать до них не нужно. Если что-то поменял и уходишь без сохранения — приложение переспросит.
+• Шапка «Сегодня» стала короче: под датой — сколько сделано, рядом с ней выбор «Я / Семья / Все» и способ показа. Другой день — свайп по списку или нажатие на дату. Вид кружками и настройки — в меню «⋯».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.1 · 2026-11-29
+Added:
+• Long-press the app icon: “New task”, “New habit”, “New purchase” — the form of that kind opens right away.
+Changed:
+• In a task, “When” is right under the title, with the time and duration in the same block. The “Someday” choice is gone from there.
+• The button in “Someday” is now called “When”, is grey and doesn’t pull focus from the tasks.
+• In a task, “Save” and “Delete” now stay at the bottom of the screen, no scrolling to reach them. Leaving with unsaved changes asks first.
+• The “Today” header is shorter: how much is done under the date, “Me / Family / All” next to the way of showing. Another day — swipe the list or tap the date. The circles view and settings are in the “⋯” menu.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/habit-app-android-0.7.1/habit-app-0.7.1.apk" length="61498392" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="9fd5f68474e39f941712ea69fd771fbf1195b3f693093261ef30a0a192306651"/>
+    </item>
+    <item>
       <title>Привычки 0.7.0</title>
       <pubDate>Sun, 22 Nov 2026 21:48:37 -0000</pubDate>
       <sparkle:version>57</sparkle:version>
