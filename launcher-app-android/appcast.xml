@@ -3,6 +3,34 @@
   <channel>
     <title>Блоки</title>
     <item>
+      <title>Блоки 0.8.2</title>
+      <pubDate>Sun, 29 Nov 2026 22:19:22 -0000</pubDate>
+      <sparkle:version>117</sparkle:version>
+      <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.2 · 2026-11-29
+Изменено:
+• Лаунчер быстрее запускается и плавнее работает: меньше подтормаживаний, когда меняешь размер блока, перетаскиваешь значок, открываешь папку, поиск или список приложений.
+• Меньше расход батареи: если синхронизация не удалась, повторная попытка ждёт всё дольше (до часа), а не повторяется при каждом возврате на главный экран.
+• Под открытым списком приложений главный экран больше не просвечивает.
+Исправлено:
+• Enter в пустом поле поиска в списке приложений больше не открывает первое приложение.
+• На странице-ленте двойное касание больше не срабатывает в режиме правки и сразу следует новой настройке.
+• Значок, который переставляешь внутри блока, больше не дрожит под пальцем.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.2 · 2026-11-29
+Changed:
+• The launcher starts faster and runs smoother: less stutter when resizing a block, dragging an icon, opening a folder, search or the app list.
+• Less battery use: after a failed sync the next try waits longer each time (up to an hour) instead of repeating on every return home.
+• The home screen no longer shows through under the open app list.
+Fixed:
+• Enter in the empty search field of the app list no longer opens the first app.
+• On a feed page a double tap no longer fires while editing and follows a changed setting right away.
+• An icon being rearranged inside a block no longer jitters under the finger.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.8.2/Blocks-0.8.2.apk" length="4314512" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="0ecb10fbc2090ee20bb36c3f2de78419d474abd8c30fe123b455c84485dbc7a9"/>
+    </item>
+    <item>
       <title>Блоки 0.8.1</title>
       <pubDate>Sun, 29 Nov 2026 18:31:03 -0000</pubDate>
       <sparkle:version>113</sparkle:version>
