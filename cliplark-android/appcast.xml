@@ -3,6 +3,28 @@
   <channel>
     <title>Cliplark</title>
     <item>
+      <title>Cliplark 0.2.0</title>
+      <pubDate>Sun, 29 Nov 2026 18:57:37 -0000</pubDate>
+      <sparkle:version>134</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.2.0 · 2026-11-29
+Добавлено:
+• Присланное с Mac («Отправить на телефон») сразу в буфере, и приходит уведомление с превью — картинку видно крупно; нажатие открывает копию.
+Изменено:
+• В буфер телефона больше не попадает каждая копия с Mac — только присланное. История синхронизируется вся. Прежний общий буфер — Настройки → «Общий буфер».
+• Копии, которые сохраняются сами (Спецвозможности), идут только в историю, а не в буфер Mac.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.2.0 · 2026-11-29
+Added:
+• What the Mac sends («Send to Phone») is on the clipboard at once, with a notification and a preview — a picture shows large; tapping opens the copy.
+Changed:
+• Not every Mac copy lands on the phone’s clipboard any more — only what the Mac sends. The whole history still syncs. The old shared clipboard: Settings → «Shared Clipboard».
+• Copies saved by themselves (Accessibility) go to the history only, not to the Mac’s clipboard.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/cliplark-android-0.2.0/Cliplark-0.2.0.apk" length="4188198" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="312bc440d6c8d7a539f69125e5c0ff3ab78bca3cb8ebb572f6a0c09731e2c6fa"/>
+    </item>
+    <item>
       <title>Cliplark 0.1.6</title>
       <pubDate>Tue, 24 Nov 2026 22:09:08 -0000</pubDate>
       <sparkle:version>128</sparkle:version>
