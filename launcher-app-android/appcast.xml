@@ -3,6 +3,34 @@
   <channel>
     <title>Блоки</title>
     <item>
+      <title>Блоки 0.8.1</title>
+      <pubDate>Sun, 29 Nov 2026 18:31:03 -0000</pubDate>
+      <sparkle:version>113</sparkle:version>
+      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.1 · 2026-11-29
+Изменено:
+• Размер и место блоков снова меняются гибко, по третям клетки: поиск или ряд значков можно сделать ниже клетки. Одну клетку всегда занимают только одиночный значок и папка-плитка.
+• Размер блока меняется только ручками на самом блоке: ширина и высота убраны из его настроек (у ленты высота осталась).
+• Долгое нажатие на значок — всегда меню приложения, даже в блоке с тесными значками; правка экрана от него больше не включается.
+• Долгое нажатие на пустое место или на блок без приложений (часы, поиск, виджет) включает правку экрана, ничего не выделяя: блок выбирается касанием.
+• В меню значка на главном экране — «Правка экрана»: на случай, когда пустого места не осталось.
+Исправлено:
+• Папка из нескольких значков без фона больше не накладывает значки друг на друга.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.1 · 2026-11-29
+Changed:
+• Block size and position are flexible again, in thirds of a cell: a search field or a row of icons can be lower than a cell. Only a single icon and a folder tile always take one cell.
+• A block is resized only by its handles on the screen: width and height are gone from its settings (a feed keeps the height).
+• A long press on an icon always opens the app's menu, even in a block of crowded icons; it no longer turns editing on.
+• A long press on an empty place or on a block without apps (clock, search, widget) turns editing on with nothing selected: tap a block to choose it.
+• The icon menu on the home screen has «Edit screen» — for when no empty place is left.
+Fixed:
+• A folder of several icons without a background no longer piles the icons on top of each other.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.8.1/Blocks-0.8.1.apk" length="4314512" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="280886e101e1c4815c1d344ddec1b98b1e276c8e9c86dcacc7d7761fbc3e7339"/>
+    </item>
+    <item>
       <title>Блоки 0.8.0</title>
       <pubDate>Sun, 29 Nov 2026 17:43:58 -0000</pubDate>
       <sparkle:version>109</sparkle:version>
