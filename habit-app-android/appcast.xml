@@ -3,6 +3,32 @@
   <channel>
     <title>Привычки</title>
     <item>
+      <title>Привычки 0.7.2</title>
+      <pubDate>Sun, 29 Nov 2026 19:34:47 -0000</pubDate>
+      <sparkle:version>69</sparkle:version>
+      <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.2 · 2026-11-29
+Изменено:
+• Порядок в «В любое время» можно менять: подержи строку и веди вверх или вниз. Подержал и отпустил на месте — как раньше, откроется меню строки.
+• Вид «Списком» убран: он почти не отличался от «По времени».
+• На «Сегодня» вместо строки «Дело на сегодня» и кнопки «Новое» — три кнопки: «+ Задача», «+ Привычка», «+ Покупка».
+• В карточке задачи «Пункты» и «Звёзды» спрятаны за кнопками «+ Пункты» и «+ Звёзды» и не занимают место, пока не нужны.
+• «Дела» теперь называются «задачами» — во всём приложении.
+• В форме «Новое» задача теперь первой. У задачи вместо «Когда-нибудь» — «Выбрать день», а у задачи и привычки можно сразу задать время.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.2 · 2026-11-29
+Changed:
+• Reorder “Any time”: hold a line and move it up or down. Hold and let go in place — its menu, as before.
+• The “List” view is gone: it barely differed from “By time”.
+• On “Today”, three buttons — “+ Task”, “+ Habit”, “+ Purchase” — replace the quick-add line and the “New” button.
+• In a task, “Checklist” and “Stars” hide behind “+” buttons and take no room until needed.
+• Russian: “дела” are now called “задачи” throughout the app.
+• In the “New” form a task comes first. A task gets “Pick a day” instead of “Someday”, and a task or a habit can get its time right there.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/habit-app-android-0.7.2/habit-app-0.7.2.apk" length="61514784" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="e5ed644de1885446458d741cb65b9bfe19be50f8cc61b6010dcd1a38b0bbc5ed"/>
+    </item>
+    <item>
       <title>Привычки 0.7.1</title>
       <pubDate>Sun, 29 Nov 2026 18:41:45 -0000</pubDate>
       <sparkle:version>63</sparkle:version>
