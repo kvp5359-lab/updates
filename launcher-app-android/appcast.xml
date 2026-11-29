@@ -3,6 +3,42 @@
   <channel>
     <title>Блоки</title>
     <item>
+      <title>Блоки 0.8.0</title>
+      <pubDate>Sun, 29 Nov 2026 17:43:58 -0000</pubDate>
+      <sparkle:version>109</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.0 · 2026-11-29
+Изменено:
+• Блоки встают только по целым клеткам: промежутки между блоками всегда ровные, значки соседних блоков стоят в линию. Старые раскладки выровнялись сами.
+• Одиночный значок и папка-плитка всегда занимают одну клетку, их размер больше не меняется.
+• «Профили» теперь называются «Режимы».
+• Оформление режима (значки, фон блоков, подписи) собрано в одном месте: «Настройки» на главном экране → «Оформление режима» или «Режимы» → режим → «Оформление».
+• Подписи под значками включаются одним переключателем, по видам — в «По видам».
+• У блока один выбор «Вид блока»: с фоном, без фона или свой, вместо двух переключателей.
+• В сетке страницы — выбор из 4, 5 или 6 клеток в ширину.
+• У часов секунды и углы настраиваются одной строкой каждые.
+• Понятнее названия: «Если не помещаются» у рядов значков, «Циферблат» у часов, «Форма» у счётчиков.
+Исправлено:
+• Папка из двух-трёх значков без фона больше не складывает значки друг на друга.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.0 · 2026-11-29
+Changed:
+• Blocks snap to whole cells only: gaps between blocks are always even and icons of neighbouring blocks line up. Older layouts are aligned automatically.
+• A single icon and a folder tile always take one cell; their size can no longer be changed.
+• «Profiles» are now called «Modes».
+• A mode's look (icons, block background, labels) lives in one place: «Settings» on the home screen → «Mode look», or «Modes» → a mode → «Look».
+• Labels under icons are switched with one toggle; per kind — under «By kind».
+• A block has one «Block look» choice — with background, without, or its own — instead of two switches.
+• The page grid offers 4, 5 or 6 cells across.
+• Clock seconds and corners are each set in one row.
+• Clearer names: «If they don't fit» for icon rows, «Dial» for the clock, «Shape» for badges.
+Fixed:
+• A folder of two or three icons without a background no longer stacks the icons on top of each other.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.8.0/Blocks-0.8.0.apk" length="4314512" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="f4a9dc06cc2766ec8b9f1f265b8bc45883096edd7a0ac22f7335ac25144f8001"/>
+    </item>
+    <item>
       <title>Блоки 0.7.9</title>
       <pubDate>Fri, 27 Nov 2026 21:31:35 -0000</pubDate>
       <sparkle:version>106</sparkle:version>
