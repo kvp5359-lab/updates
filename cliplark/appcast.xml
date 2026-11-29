@@ -3,6 +3,19 @@
   <channel>
     <title>Cliplark</title>
     <item>
+      <title>Cliplark 0.8.0</title>
+      <pubDate>Sun, 29 Nov 2026 18:58:28 -0000</pubDate>
+      <sparkle:version>134</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="ru"><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px;color:#222}@media(prefers-color-scheme:dark){body{color:#ddd;background:transparent}}h2{font-size:15px;margin:14px 0 4px}h3{font-size:13px;margin:10px 0 2px;color:#888}ul{margin:2px 0 0 18px;padding:0}li{margin:2px 0}</style><h2>Версия 0.8.0 · 2026-11-29</h2><h3>Добавлено</h3><ul><li>Отправка на телефон: «Отправить на телефон» в меню карточки или своё сочетание клавиш «Скопировать и отправить на телефон» (Настройки → Сочетания клавиш). На телефоне присланное сразу в буфере и в уведомлении с превью.</li></ul><h3>Изменено</h3><ul><li>В буфер Mac больше не попадает каждая копия с телефона — только то, что телефон прислал («Поделиться → Cliplark»). История по-прежнему синхронизируется вся. Прежний общий буфер — Настройки → Синхронизация → «Общий буфер».</li></ul>
+]]></description>
+      <description xml:lang="en"><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px;color:#222}@media(prefers-color-scheme:dark){body{color:#ddd;background:transparent}}h2{font-size:15px;margin:14px 0 4px}h3{font-size:13px;margin:10px 0 2px;color:#888}ul{margin:2px 0 0 18px;padding:0}li{margin:2px 0}</style><h2>Version 0.8.0 · 2026-11-29</h2><h3>Added</h3><ul><li>Send to the phone: «Send to Phone» in a card’s menu, or a shortcut of your own, «Copy and Send to Phone» (Settings → Shortcuts). On the phone it is on the clipboard at once, with a notification and a preview.</li></ul><h3>Changed</h3><ul><li>Not every copy from the phone lands on the Mac’s clipboard any more — only what the phone sends (Share → Cliplark). The whole history still syncs. The old shared clipboard: Settings → Sync → «Shared Clipboard».</li></ul>
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/cliplark-0.8.0/Cliplark-0.8.0.zip" length="6616123" type="application/octet-stream" sparkle:edSignature="voGb3ia+zBDVkui1F1zYgxSEpVxKQZXQsLvzZNFZ7/OwrdMRjmc53HM6G8ImkCQrC5HYc/As7Kj9v83AuTe4BA=="/>
+    </item>
+    <item>
       <title>Cliplark 0.7.2</title>
       <pubDate>Thu, 26 Nov 2026 12:09:58 -0000</pubDate>
       <sparkle:version>130</sparkle:version>
