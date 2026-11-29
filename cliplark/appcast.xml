@@ -3,6 +3,19 @@
   <channel>
     <title>Cliplark</title>
     <item>
+      <title>Cliplark 0.8.1</title>
+      <pubDate>Sun, 29 Nov 2026 21:10:51 -0000</pubDate>
+      <sparkle:version>141</sparkle:version>
+      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="ru"><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px;color:#222}@media(prefers-color-scheme:dark){body{color:#ddd;background:transparent}}h2{font-size:15px;margin:14px 0 4px}h3{font-size:13px;margin:10px 0 2px;color:#888}ul{margin:2px 0 0 18px;padding:0}li{margin:2px 0}</style><h2>Версия 0.8.1 · 2026-11-29</h2><h3>Добавлено</h3><ul><li>Кнопка «Отправить на телефон» на карточке: появляется при наведении курсора, в правом верхнем углу.</li></ul><h3>Исправлено</h3><ul><li>«Отправить на телефон» больше не показывает карточку на самом Mac.</li></ul>
+]]></description>
+      <description xml:lang="en"><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px;color:#222}@media(prefers-color-scheme:dark){body{color:#ddd;background:transparent}}h2{font-size:15px;margin:14px 0 4px}h3{font-size:13px;margin:10px 0 2px;color:#888}ul{margin:2px 0 0 18px;padding:0}li{margin:2px 0}</style><h2>Version 0.8.1 · 2026-11-29</h2><h3>Added</h3><ul><li>A «Send to Phone» button on a card: it shows up in the top right corner when you hover over the card.</li></ul><h3>Fixed</h3><ul><li>«Send to Phone» no longer pops up a card on the same Mac.</li></ul>
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/cliplark-0.8.1/Cliplark-0.8.1.zip" length="6636321" type="application/octet-stream" sparkle:edSignature="pXNemSAQLEWcKtG/iV6ufvPgwj3yMlo8Dy93eMKxU186dO8xqIZDhycU7a+lq9zM7+7ZAQhoRW9kjs7AopbfAQ=="/>
+    </item>
+    <item>
       <title>Cliplark 0.8.0</title>
       <pubDate>Sun, 29 Nov 2026 18:58:28 -0000</pubDate>
       <sparkle:version>134</sparkle:version>
