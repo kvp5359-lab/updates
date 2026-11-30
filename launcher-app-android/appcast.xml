@@ -1,7 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:kvp="https://kvp-projects.com/xmlns/updates">
   <channel>
-    <title>Блоки</title>
+    <title>Blockset</title>
+    <item>
+      <title>Blockset 0.8.5</title>
+      <pubDate>Mon, 30 Nov 2026 22:13:14 -0000</pubDate>
+      <sparkle:version>124</sparkle:version>
+      <sparkle:shortVersionString>0.8.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.5 · 2026-11-30
+Изменено:
+• Новое название — Blockset — и новый значок: три блока, как на главном экране.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.5 · 2026-11-30
+Changed:
+• A new name, Blockset, and a new icon: three blocks, as on the home screen.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.8.5/Blockset-0.8.5.apk" length="4330844" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="b7fd881ea393cb1a05f540714cb992ae648ba97c06bc84a56e3aaeca0f9ba621"/>
+    </item>
     <item>
       <title>Блоки 0.8.4</title>
       <pubDate>Sun, 29 Nov 2026 22:59:27 -0000</pubDate>
