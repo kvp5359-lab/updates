@@ -3,6 +3,26 @@
   <channel>
     <title>Привычки</title>
     <item>
+      <title>Привычки 0.8.0</title>
+      <pubDate>Sun, 29 Nov 2026 22:45:16 -0000</pubDate>
+      <sparkle:version>84</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.0 · 2026-11-29
+Изменено:
+• Отметка привычки или задачи срабатывает сразу, и приложение не замедляется со временем, сколько бы лет отметок ни накопилось. Синхронизация реже будит телефон и меньше расходует батарею.
+Исправлено:
+• Эмодзи в названиях задач и привычек больше не превращаются в «�».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.0 · 2026-11-29
+Changed:
+• Marking a habit or task responds at once, and the app no longer slows down as years of marks pile up. Syncing wakes the phone less and uses less battery.
+Fixed:
+• Emoji in task and habit names no longer turn into «�».
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/habit-app-android-0.8.0/habit-app-0.8.0.apk" length="61662244" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="2f38b34e698c4ef27c49cc76843c904499b0ff987dd9fc95733d7c4b5c375b55"/>
+    </item>
+    <item>
       <title>Привычки 0.7.2</title>
       <pubDate>Sun, 29 Nov 2026 19:34:47 -0000</pubDate>
       <sparkle:version>69</sparkle:version>
