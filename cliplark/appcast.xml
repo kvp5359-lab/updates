@@ -3,6 +3,19 @@
   <channel>
     <title>Cliplark</title>
     <item>
+      <title>Cliplark 0.9.0</title>
+      <pubDate>Mon, 30 Nov 2026 08:38:50 -0000</pubDate>
+      <sparkle:version>156</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="ru"><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px;color:#222}@media(prefers-color-scheme:dark){body{color:#ddd;background:transparent}}h2{font-size:15px;margin:14px 0 4px}h3{font-size:13px;margin:10px 0 2px;color:#888}ul{margin:2px 0 0 18px;padding:0}li{margin:2px 0}</style><h2>Версия 0.9.0 · 2026-11-30</h2><h3>Добавлено</h3><ul><li>Отправка на телефон сразу после копирования, без панели: двойное ⌘C (скопировал и сразу нажал ⌘C ещё раз) или значок телефона в строке меню, который виден несколько секунд после копирования. Оба способа включаются в Настройки → Синхронизация.</li><li>«Отправить на телефон…» в меню карточки есть и до настройки синхронизации — ведёт туда, где её включают. В знакомстве — подсказка про правый клик.</li></ul><h3>Изменено</h3><ul><li>Синхронизация с телефоном стала гораздо экономнее: Cliplark больше не скачивает одно и то же раз за разом, не будит телефон на каждую копию и не нагружает Mac, пока ничего не происходит. Отправка на телефон приходит так же быстро.</li><li>Настройки → Синхронизация разделены на «Отправку на телефон» и «С телефона», у каждого переключателя — пояснение; двойное ⌘C говорит, если не хватает разрешения. Тексты о приватности больше не обещают, что история никогда не покидает Mac: с синхронизацией она попадает на телефон зашифрованной.</li><li>Удаление списка сначала спрашивает.</li></ul>
+]]></description>
+      <description xml:lang="en"><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px;color:#222}@media(prefers-color-scheme:dark){body{color:#ddd;background:transparent}}h2{font-size:15px;margin:14px 0 4px}h3{font-size:13px;margin:10px 0 2px;color:#888}ul{margin:2px 0 0 18px;padding:0}li{margin:2px 0}</style><h2>Version 0.9.0 · 2026-11-30</h2><h3>Added</h3><ul><li>Send to the phone right after copying, without the panel: double ⌘C (copy, then press ⌘C once more at once) or a phone icon in the menu bar that shows for a few seconds after each copy. Turn either on in Settings → Sync.</li><li>«Send to Phone…» is in a card’s menu even before sync is set up — it leads to where it’s turned on. The welcome guide mentions the right click.</li></ul><h3>Changed</h3><ul><li>Sync with the phone is much lighter now: Cliplark no longer downloads the same things again and again, doesn’t wake the phone for every copy and leaves the Mac alone while nothing happens. Sends to the phone arrive just as fast.</li><li>Settings → Sync are split into «Sending to the Phone» and «From the Phone», every switch explained; double ⌘C says when a permission is missing. The privacy texts no longer promise the history never leaves the Mac: with sync on it reaches the phone, encrypted.</li><li>Deleting a list asks first.</li></ul>
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/cliplark-0.9.0/Cliplark-0.9.0.zip" length="6683045" type="application/octet-stream" sparkle:edSignature="SeeW4+2lieKVW8eeSdd7V5DI50bkDtGKoaCrfl4078zQsUw8tICEgfDOIAYKxA+W4GmocOfW49moQs9piyT/Bg=="/>
+    </item>
+    <item>
       <title>Cliplark 0.8.1</title>
       <pubDate>Sun, 29 Nov 2026 21:10:51 -0000</pubDate>
       <sparkle:version>141</sparkle:version>
