@@ -3,6 +3,32 @@
   <channel>
     <title>Блоки</title>
     <item>
+      <title>Блоки 0.8.4</title>
+      <pubDate>Sun, 29 Nov 2026 22:59:27 -0000</pubDate>
+      <sparkle:version>121</sparkle:version>
+      <sparkle:shortVersionString>0.8.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.4 · 2026-11-29
+Изменено:
+• Настройки стали короче: семь строк в три группы, а «Все приложения», «Жесты», «Счётчики уведомлений» и «О приложении» открываются отдельными экранами.
+• «Оформление» в настройках открывает главный экран с листом оформления: страница над листом меняется сразу, пока ты выбираешь.
+• Лист страницы в правке — две вкладки: «Страница» и «Оформление режима», без перехода внутрь и обратно.
+• «Новый блок» — плитки с картинками, по три в ряд.
+• «Убрать блок» переехал в самый низ листа блока, отдельной строкой: его не задеть случайно рядом с названием.
+• В режиме расписание («Включается сам») теперь выше переключателей «Пока включён».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.4 · 2026-11-29
+Changed:
+• Settings are shorter: seven rows in three groups; «All apps», «Gestures», «Notification counts» and «About» open screens of their own.
+• «Look» in the settings opens the home screen with the look sheet: the page above the sheet changes as you choose.
+• The page sheet in editing has two tabs, «Page» and «Mode look», with no going in and back.
+• «New block» is tiles with pictures, three in a row.
+• «Remove block» moved to the very bottom of the block sheet as a row of its own: it's not hit by chance next to the name.
+• In a mode, the schedule («Turns on by itself») now comes before «While on».
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.8.4/Blocks-0.8.4.apk" length="4330896" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="7f44d740fa14b7d323daee3497f78b992babfdf49e3500a8cad3292f6c78a350"/>
+    </item>
+    <item>
       <title>Блоки 0.8.3</title>
       <pubDate>Sun, 29 Nov 2026 22:29:30 -0000</pubDate>
       <sparkle:version>119</sparkle:version>
