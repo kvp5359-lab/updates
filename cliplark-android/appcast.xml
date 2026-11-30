@@ -3,6 +3,40 @@
   <channel>
     <title>Cliplark</title>
     <item>
+      <title>Cliplark 0.3.0</title>
+      <pubDate>Mon, 30 Nov 2026 06:35:50 -0000</pubDate>
+      <sparkle:version>156</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.3.0 · 2026-11-30
+Добавлено:
+• Без входа пустая лента подсказывает, что делать, и ведёт ко входу; после первого копирования — подсказка, что долгое нажатие открывает копию, удаление и «Поделиться».
+• «Выйти» сначала спрашивает: история на телефоне удаляется.
+• Если уведомления выключены, в настройках есть строка, чтобы их включить. У поиска — кнопка очистки.
+Исправлено:
+• Длинный текст в просмотре и в «Поделиться» больше не обрезается.
+• Копия, сохранённая во время синхронизации (например, через «Поделиться»), больше не застревает до следующего открытия приложения.
+Изменено:
+• Настройки понятнее: раздел «Связь с Mac» вместо «Шифрование», переключатели названы по-человечески, у ошибок — что делать дальше; «Сохранено и отправлено на Mac» после «Поделиться».
+• Лента с картинками листается легче и тратит меньше памяти, поиск не дёргается на каждой букве.
+• Телефон больше не просыпается на каждую копию на Mac — только когда Mac присылает что-то намеренно (или включено «Каждая копия с Mac — сразу в буфер»). Меньше расход батареи.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.3.0 · 2026-11-30
+Added:
+• Signed out, the empty feed says what to do and leads to signing in; after the first copy, a hint that a long press opens the copy, deleting and «Share».
+• «Sign out» asks first: the history on the phone is removed.
+• With notifications off, Settings has a row to turn them on. Search has a clear button.
+Fixed:
+• Long text is no longer cut off in the viewer and in «Share».
+• A copy saved while a sync is running (through «Share», say) no longer gets stuck until the app is opened again.
+Changed:
+• Clearer settings: a «Link with Mac» section instead of «Encryption», plainly named switches, errors say what to do next; «Saved and sent to the Mac» after «Share».
+• The feed with pictures scrolls more lightly and uses less memory; search no longer jumps on every letter.
+• The phone no longer wakes up for every copy on the Mac — only when the Mac sends something on purpose (or «Every Mac copy straight to the clipboard» is on). Less battery use.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/cliplark-android-0.3.0/Cliplark-0.3.0.apk" length="4188194" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="c7c6a496d074c4f968bef8555a9bc5af726cefd3c133506a314af9cd8af7c94c"/>
+    </item>
+    <item>
       <title>Cliplark 0.2.1</title>
       <pubDate>Sun, 29 Nov 2026 21:12:13 -0000</pubDate>
       <sparkle:version>141</sparkle:version>
