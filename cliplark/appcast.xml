@@ -3,6 +3,19 @@
   <channel>
     <title>Cliplark</title>
     <item>
+      <title>Cliplark 0.10.0</title>
+      <pubDate>Mon, 30 Nov 2026 10:43:09 -0000</pubDate>
+      <sparkle:version>164</sparkle:version>
+      <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="ru"><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px;color:#222}@media(prefers-color-scheme:dark){body{color:#ddd;background:transparent}}h2{font-size:15px;margin:14px 0 4px}h3{font-size:13px;margin:10px 0 2px;color:#888}ul{margin:2px 0 0 18px;padding:0}li{margin:2px 0}</style><h2>Версия 0.10.0 · 2026-11-30</h2><h3>Добавлено</h3><ul><li>«Показать в истории» в меню карточки (правый клик) в поиске, фильтре или списке: открывает всю историю на этой карточке, рядом — то, что копировалось вместе с ней.</li><li>Панель помнит место: если открыть её снова в течение двух минут, она откроется там, где ты её оставил (или где вставил карточку), а не наверху — удобно перекопировать соседние карточки по очереди. Скопировал что-то новое — панель снова открывается наверху.</li><li>История разбита на блоки: копии, сделанные почти подряд, стоят вместе, между блоками — черта, а над началом блока — когда он сделан («14:32», «Вчера, 09:10»). Новый блок начинается после паузы больше пяти минут.</li><li>У копий старше двух часов внизу карточки — дата и время вместо «5 ч»: «14:32» сегодня, «Вчера, 14:32», «Пт 14:32» на этой неделе, дальше — число и месяц, а для прошлых лет — полная дата.</li></ul>
+]]></description>
+      <description xml:lang="en"><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px;color:#222}@media(prefers-color-scheme:dark){body{color:#ddd;background:transparent}}h2{font-size:15px;margin:14px 0 4px}h3{font-size:13px;margin:10px 0 2px;color:#888}ul{margin:2px 0 0 18px;padding:0}li{margin:2px 0}</style><h2>Version 0.10.0 · 2026-11-30</h2><h3>Added</h3><ul><li>«Show in History» in a card’s menu (right click) while searching, filtering or in a list: opens the whole history at that card, next to what was copied around it.</li><li>The panel remembers its place: open it again within two minutes and it opens where you left it (or where you pasted a card) instead of at the top — handy for copying neighbouring cards one by one. Copy something new and it opens at the top again.</li><li>The history is split into blocks: copies made close together stay together, with a line between blocks and the block’s time above its start («14:32», «Yesterday, 09:10»). A pause of more than five minutes starts a new block.</li><li>Copies older than two hours show the date and time at the bottom of the card instead of «5 hr»: «14:32» today, «Yesterday, 14:32», «Fri 14:32» this week, then the day and month, and the full date for past years.</li></ul>
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/cliplark-0.10.0/Cliplark-0.10.0.zip" length="6707399" type="application/octet-stream" sparkle:edSignature="izLpo3qj4/2WmE2YE8vHaqQ06nMTSUuy+ZmlZGlkBtcMVmY/fJOO+UZGi4HrErV90cTYmyg+T5i439x8gmjIBQ=="/>
+    </item>
+    <item>
       <title>Cliplark 0.9.0</title>
       <pubDate>Mon, 30 Nov 2026 08:38:50 -0000</pubDate>
       <sparkle:version>156</sparkle:version>
