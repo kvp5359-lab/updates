@@ -3,6 +3,22 @@
   <channel>
     <title>Cliplark</title>
     <item>
+      <title>Cliplark 0.3.1</title>
+      <pubDate>Wed, 02 Dec 2026 12:18:19 -0000</pubDate>
+      <sparkle:version>167</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.3.1 · 2026-12-02
+Исправлено:
+• Присланное с Mac снова приходит, когда Cliplark закрыт. Раньше, если телефон включался без сети, приложение тихо падало, и Android переставал будить его, пока его не откроешь. Заодно закрыты другие места, где Cliplark мог упасть в фоне: автосохранение копий, копирование очень большого текста, подключение по QR-коду и вход.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.3.1 · 2026-12-02
+Fixed:
+• What the Mac sends arrives again while Cliplark is closed. Before, if the phone started without a network, the app quietly crashed and Android stopped waking it until it was opened. Other places where Cliplark could crash in the background are closed too: saving copies by itself, copying a very long text, connecting by QR code and signing in.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/cliplark-android-0.3.1/Cliplark-0.3.1.apk" length="4188194" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="fe7af4013ded75b836a2b7fafb7f244275ed055bbc35762e2aa0c5a3a3f064c8"/>
+    </item>
+    <item>
       <title>Cliplark 0.3.0</title>
       <pubDate>Mon, 30 Nov 2026 06:35:50 -0000</pubDate>
       <sparkle:version>156</sparkle:version>
