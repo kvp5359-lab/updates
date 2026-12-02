@@ -3,6 +3,19 @@
   <channel>
     <title>Shotlark</title>
     <item>
+      <title>Shotlark 0.18.0</title>
+      <pubDate>Wed, 02 Dec 2026 14:56:49 -0000</pubDate>
+      <sparkle:version>245</sparkle:version>
+      <sparkle:shortVersionString>0.18.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="ru"><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px;color:#222}@media(prefers-color-scheme:dark){body{color:#ddd;background:transparent}}h2{font-size:15px;margin:14px 0 4px}h3{font-size:13px;margin:10px 0 2px;color:#888}ul{margin:2px 0 0 18px;padding:0}li{margin:2px 0}</style><h2>Версия 0.18.0 · 2026-12-02</h2><h3>Добавлено</h3><ul><li>Запись области запоминает последнюю рамку: в следующий раз она сразу видна, с точками по углам и затемнением вокруг. Её можно записать как есть, подвинуть, растянуть или нарисовать новую мимо неё.</li></ul><h3>Изменено</h3><ul><li>Запись экрана удобнее: обратный отсчёт идёт посреди записываемой области, кнопка «Стоп» чёрная и не кажется недоступной, а в окне после записи видео со скруглёнными углами и отступами на чёрном фоне.</li><li>«Спрашивать имя файла» (Настройки → Снимки) теперь действует и на «Сохранить» в редакторе: при первом сохранении снимка спросит папку и имя.</li></ul><h3>Исправлено</h3><ul><li>Закреплённый снимок можно уменьшить или увеличить, потянув за любой край или угол, в том числе сделать меньше исходного.</li><li>При записи с USB-микрофоном (например, проводными EarPods) уровень звука показывается правильно, а значок микрофона больше не краснеет, будто микрофон молчит.</li><li>Окно редактора, подросшее под пометку за краем снимка, возвращается к прежнему размеру, когда пометку отменили или удалили.</li></ul>
+]]></description>
+      <description xml:lang="en"><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px;color:#222}@media(prefers-color-scheme:dark){body{color:#ddd;background:transparent}}h2{font-size:15px;margin:14px 0 4px}h3{font-size:13px;margin:10px 0 2px;color:#888}ul{margin:2px 0 0 18px;padding:0}li{margin:2px 0}</style><h2>Version 0.18.0 · 2026-12-02</h2><h3>Added</h3><ul><li>Area recording remembers the last frame: next time it shows right away, with handles on its corners and the rest dimmed. Record it as it is, move it, resize it, or draw a new one beside it.</li></ul><h3>Changed</h3><ul><li>Screen recording is easier to follow: the countdown shows in the middle of the recorded area, the Stop button is black so it no longer looks disabled, and after a recording the video has rounded corners and room around it, on black.</li><li>Ask for the file name (Settings → Screenshots) now works for Save in the editor too: the first save of a screenshot asks for the folder and the name.</li></ul><h3>Fixed</h3><ul><li>Resize a pinned screenshot by dragging any edge or corner, smaller than it was taken too.</li><li>While recording with a USB microphone (wired EarPods, say), its level shows right, and the microphone icon no longer turns red as if it were silent.</li><li>The editor window that grew for a mark past the picture's edge goes back to its size once that mark is undone or deleted.</li></ul>
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/shotlark-0.18.0/Shotlark-0.18.0.zip" length="7105041" type="application/octet-stream" sparkle:edSignature="PDp5YhjWkec5VomS8PG3o4+6qWHbsdooLDqAq1psInzUdGCfw1vRSiyBiD9pOiXTAnjlhxrF4+cHoP0GI+9CCA=="/>
+    </item>
+    <item>
       <title>Shotlark 0.17.0</title>
       <pubDate>Wed, 11 Nov 2026 15:10:19 -0000</pubDate>
       <sparkle:version>232</sparkle:version>
