@@ -3,6 +3,46 @@
   <channel>
     <title>Shotlark</title>
     <item>
+      <title>Shotlark 0.3.0</title>
+      <pubDate>Wed, 02 Dec 2026 14:48:20 -0000</pubDate>
+      <sparkle:version>243</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.3.0 · 2026-12-02
+Добавлено:
+• Лицензии компонентов: какие чужие программы внутри и на каких условиях (Настройки → О программе).
+• Важное объявление от разработчика (например, о неудачной версии) показывается заметно: один раз, не забирая фокус и не посреди записи.
+• Отчёты об ошибках, по желанию: Shotlark спросит один раз, изменить можно в Настройках → О программе. Твоих снимков, текстов и имён файлов в отчётах нет.
+• Текст можно схватить за край рамки и перетащить, даже прямо во время набора: на краю курсор становится крестиком со стрелками. После перетаскивания можно сразу печатать дальше.
+• Можно выбирать, куда сохранить снимок: включи Настройки → Снимки → Файлы → «Спрашивать, куда сохранять», и кнопка «Сохранить» в редакторе будет спрашивать папку и имя файла.
+• Курсор подсказывает, что можно сделать. Над любой пометкой, которую можно перетащить, он становится крестиком со стрелками, с каким бы инструментом ты ни работал. На точках, за которые меняют размер, — стрелками в сторону растяжения. На концах стрелок и линий — прицелом.
+Изменено:
+• Ctrl+C в редакторе копирует картинку и сразу закрывает окно, как на Mac. Кнопка «Копировать» на панели по-прежнему окно не закрывает.
+• Длинный текст на скриншоте сам переносится на новую строку у правого края картинки, а не растягивает холст вправо. Удобно для надиктованного текста. Пометки, сделанные раньше, остаются как были.
+Исправлено:
+• Пометка, которую тянешь за край снимка (например, прямоугольник вверх), больше не разгоняется сама и не сдвигает картинку под мышкой: холст расширяется, когда отпускаешь кнопку.
+• Автопрокрутка в длинном скриншоте ждёт, пока страница остановится, и только потом снимает: меньше разрывов и повторов на сайтах с плавной прокруткой.
+• Уже поставленные пометки можно перетаскивать любым инструментом, а не только «Выбором». Текст двигается и с инструментом «Текст»: перетаскивание двигает его, а простой клик открывает для правки.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.3.0 · 2026-12-02
+Added:
+• Component licenses: which third-party parts are inside and on what terms (Settings → About).
+• An important announcement from the developer (a bad release, say) is now hard to miss: shown once, without taking focus or interrupting a recording.
+• Optional error reports: Shotlark asks once, change it in Settings → About. Your captures, texts and file names are never in them.
+• Grab a text by the edge of its frame to drag it, even while typing: the cursor turns into a four-way arrow there. After the move, keep typing right away.
+• Choose where a screenshot goes: turn on Settings → Screenshots → Files → Ask where to save, and Save in the editor asks for the folder and the file name.
+• The cursor shows what you can do: a four-way arrow over any mark you can drag, whatever tool is on; resize arrows on the points that resize a mark; a crosshair on the ends of arrows and lines.
+Changed:
+• Ctrl+C in the editor copies the picture and closes the window, as on the Mac. The Copy button on the bar still keeps it open.
+• Long text on a screenshot now wraps at the picture's right edge instead of stretching the canvas sideways, handy for dictated text. Text added earlier stays as it was.
+Fixed:
+• A mark dragged past the picture's edge (a rectangle drawn upward, say) no longer runs away or shifts the picture under the mouse: the canvas grows once the button is released.
+• Auto-scroll in a scrolling capture waits for the page to stop before taking it: fewer gaps and repeats on sites that scroll smoothly.
+• Marks already on the picture can be dragged with any tool, not only Select. Text moves with the Text tool too: a drag moves it, a plain click edits it.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/shotlark-windows-0.3.0/Shotlark-0.3.0-setup.exe" length="58423807" type="application/octet-stream" sparkle:os="windows" kvp:arch="x64" kvp:sha256="9a38f591fabb51ed82c8cf5b6e713afca7461fb58a7f717ad069b7781076254c" kvp:signature="DJHPSNScTaqwVb8FlTKVx8Q9zMhN+tSH2rM1xaY+HZ5BZ3hW2J3038ToqvmzfcmEf5SboxltYkvB2KUVipyKDQ=="/>
+    </item>
+    <item>
       <title>Shotlark 0.2.0</title>
       <pubDate>Fri, 30 Oct 2026 19:15:38 -0000</pubDate>
       <sparkle:version>185</sparkle:version>
