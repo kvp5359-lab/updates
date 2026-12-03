@@ -3,6 +3,32 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.4</title>
+      <pubDate>Thu, 03 Dec 2026 08:30:16 -0000</pubDate>
+      <sparkle:version>261</sparkle:version>
+      <sparkle:shortVersionString>0.7.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.4 · 2026-12-03
+Добавлено:
+• Нейросеть может написать текст для чтения под тебя: выбери тему, уровень, жанр (рассказ, диалог, статья, письмо, новость, сказка), объём, время и грамматику. В «Чтении» → «Добавить» → «Сгенерировать нейросетью».
+• Все способы добавить текст собраны в одну кнопку «Добавить» рядом с «Каталогом»: вставить текст, открыть файл, видео с YouTube, сгенерировать.
+• В «Словах» можно выбрать, что видно в строке списка: слово, перевод, пример, группа, кнопка звука. Найдёшь в кнопке фильтров, раздел «В карточке».
+Исправлено:
+• В читалке переключение «Кто переводит» на нейросеть теперь действительно срабатывает сразу: больше не нужно выходить из книги и открывать её заново.
+• В списке книг названия стоят ровно, даже когда рядом ролик с широкой картинкой.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.4 · 2026-12-03
+Added:
+• The AI can write a reading text just for you: pick a topic, level, genre (story, dialogue, article, letter, news, fairy tale), length, tense and grammar. In «Reading» → «Add» → «Generate with AI».
+• All the ways to add a text are in one «Add» button next to «Catalog»: paste text, open a file, a YouTube video, generate.
+• In «Words» you can choose what a list row shows: the word, the translation, the example, the group, the sound button. It's under the filters button, «In the card».
+Fixed:
+• In the reader, switching «Who translates» to the AI now really works at once: no need to leave the book and open it again.
+• In the book list the titles line up, even next to a video with its wide still.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.4/LanguageApp-0.7.4.apk" length="82421751" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="4f8eb9e876cfd9d86c09fb4548d9931c817e6cc5f37f9cc0f55e63cd0efd0ff8"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.3</title>
       <pubDate>Thu, 03 Dec 2026 07:39:33 -0000</pubDate>
       <sparkle:version>257</sparkle:version>
