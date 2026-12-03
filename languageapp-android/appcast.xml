@@ -3,6 +3,40 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.3</title>
+      <pubDate>Thu, 03 Dec 2026 07:39:33 -0000</pubDate>
+      <sparkle:version>257</sparkle:version>
+      <sparkle:shortVersionString>0.7.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.3 · 2026-12-03
+Добавлено:
+• Видео с YouTube можно читать как книгу: в «Чтении» нажми «По ссылке · Видео с YouTube» или поделись роликом из приложения YouTube. Текст собирается из субтитров ролика, сам ролик не скачивается.
+• В библиотеке появился переключатель «Все · Книги · Видео», у роликов — их кадр вместо обложки и «Открыть на YouTube» в меню.
+Изменено:
+• В «Бластере» астероиды падают медленнее на всех трёх скоростях.
+• В списке книг видно, когда каждая книга читалась последний раз: «сегодня в 07:30», «вчера в 21:10», день недели или число. Так же теперь показаны даты на «Сегодня».
+• В уроке дня выполненный шаг оставляет свой значок и название, чтобы было видно, что именно сделано.
+• В «Парах» нажатая первой карточка выделена толстой обводкой и наклоном, пока не выберешь вторую.
+Исправлено:
+• В читалке, если переключить «Кто переводит» на нейросеть, она сразу начинает переводить то место, которое ты читаешь, а не ждёт, пока перелистнёшь.
+• В «Учить» карточка с вопросом больше не вырастает после ответа и не сдвигает всё вниз: она только становится цветной и наклоняется.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.3 · 2026-12-03
+Added:
+• YouTube videos can be read like books: in «Reading» tap «By link · YouTube video», or share a video from the YouTube app. The text is made from the video's subtitles; the video itself isn't downloaded.
+• The library has an «All · Books · Videos» switch; videos show their still instead of a cover and «Open on YouTube» in the menu.
+Changed:
+• In «Blaster» the asteroids fall slower at all three speeds.
+• The book list shows when you last read each one: «today at 07:30», «yesterday at 21:10», a weekday or a date. Dates on «Today» are shown the same way.
+• In the day's lesson a finished step keeps its icon and name, so you can see what was done.
+• In «Pairs» the card you tapped first has a bold outline and a tilt until you pick the second one.
+Fixed:
+• In the reader, turning «Who translates» to the AI now starts translating the place you're reading at once, not after the next page turn.
+• In «Learn» the question card no longer grows after you answer and pushes everything down: it only takes its color and tilts.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.3/LanguageApp-0.7.3.apk" length="82356215" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="51771b6e15aa623717e6bd485e2534ca1ebedf68a17e02083a4e862a6c4c2943"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.2</title>
       <pubDate>Sun, 22 Nov 2026 22:01:10 -0000</pubDate>
       <sparkle:version>252</sparkle:version>
