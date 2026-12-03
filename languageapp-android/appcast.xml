@@ -3,6 +3,60 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.5</title>
+      <pubDate>Thu, 03 Dec 2026 12:15:12 -0000</pubDate>
+      <sparkle:version>267</sparkle:version>
+      <sparkle:shortVersionString>0.7.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.5 · 2026-12-03
+Добавлено:
+• Темы стали сквозными: в «Скажи фразу», «Своём режиме» разговора и «Тексте от нейросети» при выборе темы сверху стоят «Мои темы». Выбранная своя тема приносит свои слова: нейросеть вплетает их, начиная с тех, что пора повторить. Прежние готовые темы остались ниже, как «Идеи».
+• Темы теперь сохраняются в облаке вместе со словами и книгами и появляются на другом телефоне.
+• Экран «Текст от нейросети» стал живее: просьба одной фразой («Напиши диалог на ≈300 слов про…»), нажми на розовое слово, чтобы поменять. Есть «Сюрприз», который выберет всё наугад.
+• В списке книг под каждой — тонкая полоска, сколько прочитано.
+• Объём сгенерированного текста можно задать любым числом слов: «Объём» → «Своё…».
+Исправлено:
+• Экраны с выбором параметров («Скажи фразу», «Свой режим» разговора) больше не тормозят и не перерисовываются без конца.
+• При повторном открытии «Темы» твоя тема остаётся выбранной в списке, а не превращается в разовую при «Готово».
+• В «Своём режиме» разговора с темой партнёр вплетает слова темы, и строка на экране показывает именно их.
+• Ярлык «Переводчик» не открывает второй переводчик поверх уже открытого.
+• В «Тексте от нейросети» слово во фразе сразу меняется на выбранное, а число слов склоняется правильно («≈31 слово»). Тема пишется как «на тему «Погода»».
+• Видео с YouTube: понятные сообщения, если ролик закрыт, YouTube не отдал субтитры или нет сети, а «Ещё раз» доступно, когда есть смысл повторить. Вторая ссылка через «Поделиться» открывает свой ролик, а текст без ссылки сразу говорит, что это не ссылка на YouTube.
+• Вставленная ссылка на YouTube больше не уводит с экрана и не стирает текст: под полем появляется кнопка «Сделать текст из видео». Заметка со ссылкой внутри остаётся обычным текстом.
+• Из субтитров убираются только звуковые пометки вроде «(Laughter)»; слова в скобках, например «(Paris)», остаются.
+• Карточка в «Учить» не растёт и после неверного ответа.
+• В «Словах» строка всегда показывает слово, даже если в «В карточке» оставить только звук или группу.
+• Фильтр «Книги» или «Видео» без подходящих текстов пишет «Здесь пока ничего нет», а не просит добавить первую книгу.
+• Длинные тексты от нейросети больше не обрываются на середине.
+• В «Бластере» рекорды считаются заново для новых, более медленных скоростей.
+• Кнопка «Добавить» в «Чтении» теперь той же высоты, что «Каталог».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.5 · 2026-12-03
+Added:
+• Topics now run through the app: in «Say a phrase», the conversation's «Own mode» and «Text from AI» the topic choice starts with «My topics». A topic of yours brings its words: the AI weaves them in, the ones due for review first. The former ready topics stay below as «Ideas».
+• Topics are now kept in the cloud along with words and books, and show up on another phone.
+• The «Text from AI» screen is livelier: the request reads as one sentence («Write a dialogue of ≈300 words about…»), tap a pink word to change it. «Surprise» picks everything at random.
+• Each book in the list has a thin line showing how much of it is read.
+• A generated text can be any number of words: «Length» → «Your own…».
+Fixed:
+• Screens with practice choices («Say a phrase», the conversation's «Own mode») no longer lag or redraw endlessly.
+• Opening «Topic» again keeps your topic chosen in the list instead of turning it into a one-off on «Done».
+• In the conversation's «Own mode» with a topic, the partner weaves in the topic's words, and the line on screen shows exactly those.
+• The «Translator» shortcut no longer opens a second translator over one already open.
+• In «Text from AI» the word in the sentence changes at once to the one chosen, and the word count reads right («≈31 слово»). A topic reads as «на тему «Погода»».
+• YouTube videos: clear messages when a video is closed, YouTube held the subtitles back or there's no network, with «Try again» where it makes sense. A second link shared opens its own video, and a shared text without one says at once it isn't a YouTube link.
+• A pasted YouTube link no longer leaves the screen or wipes the text: a «Make a text from the video» button appears under the field. A note with a link inside stays a text.
+• Only sound marks like «(Laughter)» are taken out of subtitles; words in brackets such as «(Paris)» stay.
+• The «Learn» card doesn't grow after a wrong answer either.
+• In «Words» a row always shows the word, even with only the sound or the group left on in «In the card».
+• The «Books» or «Videos» filter with nothing to show says «Nothing here yet» instead of asking for a first book.
+• Long AI-written texts are no longer cut off midway.
+• In «Blaster» records start anew for the new, slower speeds.
+• The «Add» button in «Reading» is now as tall as «Catalog».
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.5/LanguageApp-0.7.5.apk" length="82438135" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="23f1ea65e78be5b1886c79cedc813fff07e3e2f297eb9331509264e90e087d8a"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.4</title>
       <pubDate>Thu, 03 Dec 2026 08:30:16 -0000</pubDate>
       <sparkle:version>261</sparkle:version>
