@@ -3,6 +3,28 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.6</title>
+      <pubDate>Thu, 03 Dec 2026 13:19:44 -0000</pubDate>
+      <sparkle:version>269</sparkle:version>
+      <sparkle:shortVersionString>0.7.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.6 · 2026-12-03
+Изменено:
+• В «Словах» над списком теперь только твои темы с числом слов. Выбрал тему — видны все её слова, и «Учить» идёт по теме. Книги из этого ряда убраны.
+• Откуда слово (книги и видео, твои записи, разговоры, тексты от нейросети, подборки тем, вручную) выбирается в фильтрах, раздел «Откуда». В строке слова тихо подписаны источник и темы.
+Добавлено:
+• В меню книги: «Отнести к теме…» и «Сделать темой». Слова книги тогда становятся словами темы, а в строке книги видна её тема.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.6 · 2026-12-03
+Changed:
+• In «Words» the row above the list now holds only your topics with their word counts. A topic chosen shows all its words, and «Learn» goes by the topic. Books are gone from that row.
+• Where a word came from (books and videos, your recordings, conversations, AI texts, topic picks, by hand) is chosen in the filters, «From». A word's row quietly says its source and topics.
+Added:
+• In a book's menu: «Put in a topic…» and «Make it a topic». The book's words then become the topic's, and the book's row shows its topic.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.6/LanguageApp-0.7.6.apk" length="82454519" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="8f8ad219b5563a6b1cd1309936b780271671e1f708f7716323b23897b0db610f"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.5</title>
       <pubDate>Thu, 03 Dec 2026 12:15:12 -0000</pubDate>
       <sparkle:version>267</sparkle:version>
