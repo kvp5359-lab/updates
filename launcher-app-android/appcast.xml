@@ -3,6 +3,34 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.8.6</title>
+      <pubDate>Fri, 04 Dec 2026 21:46:51 -0000</pubDate>
+      <sparkle:version>128</sparkle:version>
+      <sparkle:shortVersionString>0.8.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.6 · 2026-12-04
+Изменено:
+• Значки в открытой папке стали крупнее.
+• Значок из открытой папки можно вынести наружу: зажми и веди за край папки — она закроется, а значок поедет за пальцем на страницу, в блок или в другую папку.
+• Приложения можно бросать и в папки на странице-ленте, как на обычной странице.
+• Положи значок на другой отдельный значок — на его месте появится папка с обоими приложениями. Пока держишь над значком, он подсвечивается.
+• На странице «Минимализм» приложения перетаскиваются: из списка всех приложений и с других страниц — в список, внутри списка — на другое место, из списка — на другую страницу или в блок.
+Исправлено:
+• Приложение, найденное поиском, теперь сразу встаёт первым среди восьми значков пустого поиска и вытесняет самые старые. Раздел называется «Недавние»: сначала найденные поиском, дальше — последние запущенные.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.6 · 2026-12-04
+Changed:
+• Icons in an open folder are bigger.
+• An icon can be carried out of an open folder: hold it and move past the folder's edge — the folder closes and the icon follows your finger onto the page, into a block or another folder.
+• Apps can be dropped into folders on a feed page too, as on a regular page.
+• Put an icon on another lone icon and a folder with both apps appears in its place. While you hold it over the icon, the icon lights up.
+• On a «Minimal» page apps can be dragged: from the list of all apps and other pages into the list, to another place within it, and out to another page or into a block.
+Fixed:
+• An app found with the search now comes first among the eight icons of the empty search and pushes the oldest out. The section is called «Recent»: the ones found with the search first, then the ones launched lately.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.8.6/Blockset-0.8.6.apk" length="4330844" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="1d7d460ee7cd1bc4a4e9a5f7f256cf8e7bea329960c0d19ff5de1d9d89028eb0"/>
+    </item>
+    <item>
       <title>Blockset 0.8.5</title>
       <pubDate>Mon, 30 Nov 2026 22:13:14 -0000</pubDate>
       <sparkle:version>124</sparkle:version>
