@@ -3,6 +3,30 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.7</title>
+      <pubDate>Fri, 04 Dec 2026 07:28:06 -0000</pubDate>
+      <sparkle:version>275</sparkle:version>
+      <sparkle:shortVersionString>0.7.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.7 · 2026-12-04
+Изменено:
+• Экран «Текст от нейросети» стал проще и ярче: сверху тёмная карточка, где крупно видно, что получится («💬 Диалог на тему …»), с кнопками объёма, уровня и стиля. Ниже чипами выбираешь жанр и тему, твои темы стоят первыми. Кубик 🎲 выбирает всё наугад.
+Добавлено:
+• Текст от нейросети сразу приходит с переводом абзацев на твой язык: «Под абзацем» и «Под предложением» работают сразу и бесплатно, без отдельного разбора.
+• Тему слова можно выбрать при добавлении слова и поменять в его карточке: нажми на тему, чтобы добавить слово в неё или убрать. Тем у слова может быть несколько, из словаря оно не удаляется.
+• В строке слова темы показаны отдельной строкой. В «В карточке» теперь два переключателя: «Откуда» и «Тема».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.7 · 2026-12-04
+Changed:
+• The «Text from AI» screen is simpler and brighter: a dark card on top shows in big what you'll get («💬 Dialogue on …»), with buttons for length, level and style. Below, chips pick the genre and the topic, your topics first. The 🎲 die picks everything at random.
+Added:
+• A text from the AI comes with its paragraphs translated into your language: «Under the paragraph» and «Under the sentence» work at once and for free, with no separate breakdown.
+• A word's topics can be chosen when adding it and changed in its card: tap a topic to put the word in or take it out. A word may be in several topics and stays in the dictionary.
+• A word's topics show on a line of their own. «In the card» now has two switches: «From» and «Topic».
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.7/LanguageApp-0.7.7.apk" length="82487283" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="9c44740a1c752488e17a38d9f0e35044edf5765303e6ea188e720a141a71bf6d"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.6</title>
       <pubDate>Thu, 03 Dec 2026 13:19:44 -0000</pubDate>
       <sparkle:version>269</sparkle:version>
