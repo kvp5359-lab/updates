@@ -3,6 +3,34 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.8.7</title>
+      <pubDate>Fri, 04 Dec 2026 23:53:01 -0000</pubDate>
+      <sparkle:version>133</sparkle:version>
+      <sparkle:shortVersionString>0.8.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.7 · 2026-12-05
+Изменено:
+• Отдельного режима правки больше нет. Зажми блок мимо значков — он поднимется, и его можно сразу перенести тем же пальцем. Отпустишь — вокруг появятся ручки размера, настройки и «Убрать». Нажми мимо, и блок снова обычный.
+• Сетка видна только пока переносишь блок или меняешь его размер.
+• В меню значка появился пункт «Размер и место»: так можно взять блок, где значки стоят вплотную.
+• Зажми пустое место — откроется меню: добавить блок, новая страница, страница и оформление, обои. Ленту теперь упорядочивают через «Упорядочить ленту» в этом меню.
+• У отдельного значка в настройках больше нет выбора «Вид блока»: он выглядит как остальные значки режима.
+Исправлено:
+• Если поднёс значок к папке, она открылась, а ты передумал, — уведи палец за край папки: она закроется, и место можно искать дальше на странице.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.7 · 2026-12-05
+Changed:
+• No separate editing mode any more. Hold a block away from its icons — it lifts and moves with the same finger. Let go, and it shows handles to resize it, its settings and «Remove». Tap elsewhere and it's a plain block again.
+• The grid shows only while you move a block or change its size.
+• An icon's menu has «Size and place»: a way to take a block whose icons sit edge to edge.
+• Hold an empty place for a menu: add a block, a new page, page and look, wallpaper. The feed is arranged with «Arrange the feed» from this menu.
+• A lone icon's settings no longer offer «Block look»: it looks like the mode's other icons.
+Fixed:
+• If a folder opened while you were carrying an icon and you changed your mind, move your finger past its edge: it closes and you can go on looking for a place on the page.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.8.7/Blockset-0.8.7.apk" length="4347228" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="a35e3f5bed8bdbeb1a51825a5119d6f07ab80251bef856eb4cdb0d7f08058d75"/>
+    </item>
+    <item>
       <title>Blockset 0.8.6</title>
       <pubDate>Fri, 04 Dec 2026 21:46:51 -0000</pubDate>
       <sparkle:version>128</sparkle:version>
