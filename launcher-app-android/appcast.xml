@@ -3,6 +3,34 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.11.0</title>
+      <pubDate>Sat, 05 Dec 2026 17:22:10 -0000</pubDate>
+      <sparkle:version>156</sparkle:version>
+      <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.11.0 · 2026-12-05
+Добавлено:
+• «Минимализм»: долгое нажатие на пустом месте — «Приложение» (добавить любое в конец списка) и «Новая папка» (сразу спросит название).
+• «Минимализм»: перетащи приложение на другое — получится папка из двух, и сразу можно дать ей название. Если держать между строками, они раздвигаются, показывая, куда встанет приложение.
+• Любое приложение можно переименовать: меню значка → «Переименовать». Новое имя видно везде — на страницах, в списке всех приложений и в поиске (находится и по старому имени), и переезжает на другие телефоны. «Как было» возвращает исходное.
+Изменено:
+• Внизу экрана больше нет названия режима и стрелки — остались только точки страниц. Список всех приложений открывается смахиванием вверх (стрелка вернётся, только если на смахивание вверх назначено другое действие), режимы — в настройках.
+Исправлено:
+• Выбор приложений больше не закрывается случайным смахиванием, если что-то уже отмечено: закрыть можно только «Готово» или «Отмена».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.11.0 · 2026-12-05
+Added:
+• «Minimal»: a long press on an empty spot now offers «App» (add any app to the end of the list) and «New folder» (asks for its name right away).
+• «Minimal»: drop an app onto another and the two become a folder, with its name asked at once. Held between two lines, they move apart to show where the app will go.
+• Rename any app: the icon's menu → «Rename». The new name shows everywhere — pages, the list of all apps and search (the old name still finds it) — and on your other phones. «As it was» brings the original back.
+Changed:
+• The mode's name and the arrow are gone from the bottom of the screen; only the page dots stay. Swipe up for all apps (the arrow comes back only if swiping up does something else); modes are in the settings.
+Fixed:
+• Picking apps no longer closes on an accidental swipe once something is ticked: only «Done» or «Cancel» close it.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.11.0/Blockset-0.11.0.apk" length="4445532" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="e29f5abe893330855c3a50dcc5b251afa5ef88dc1d987c91ea24d402b52eb41f"/>
+    </item>
+    <item>
       <title>Blockset 0.10.0</title>
       <pubDate>Sat, 05 Dec 2026 16:54:14 -0000</pubDate>
       <sparkle:version>154</sparkle:version>
