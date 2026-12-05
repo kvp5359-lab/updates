@@ -3,6 +3,26 @@
   <channel>
     <title>Привычки</title>
     <item>
+      <title>Привычки 0.8.1</title>
+      <pubDate>Sat, 05 Dec 2026 06:31:23 -0000</pubDate>
+      <sparkle:version>87</sparkle:version>
+      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.1 · 2026-12-05
+Добавлено:
+• Привычку можно перенести прямо из напоминания: кнопка «Перенести» — на завтра в то же время, на любой день и время или просто пропустить, серия не прервётся. То же — при удержании привычки на «Сегодня».
+Изменено:
+• Окно привычки при удержании стало карточкой: большая кнопка «Сделано», серия и лучший результат, перенос на завтра одним нажатием, пропуск и заметка. Всё срабатывает сразу, без «Сохранить».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.1 · 2026-12-05
+Added:
+• Move a habit right from its reminder: “Move” — to tomorrow at the same time, to any day and time, or just skip it without breaking the streak. The same when you hold a habit on “Today”.
+Changed:
+• Holding a habit opens a card: a big “Done” button, the streak and your best, move to tomorrow in one tap, skip and a note. Everything applies at once, no “Save”.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/habit-app-android-0.8.1/habit-app-0.8.1.apk" length="61678628" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="c2bb42c711647ba3ec817e85a2ffb4dfd976c48a29cec3fa8a7ede2fd68aae55"/>
+    </item>
+    <item>
       <title>Привычки 0.8.0</title>
       <pubDate>Sun, 29 Nov 2026 22:45:16 -0000</pubDate>
       <sparkle:version>84</sparkle:version>
