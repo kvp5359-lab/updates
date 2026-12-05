@@ -3,6 +3,22 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.9.1</title>
+      <pubDate>Sat, 05 Dec 2026 10:29:04 -0000</pubDate>
+      <sparkle:version>149</sparkle:version>
+      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.9.1 · 2026-12-05
+Исправлено:
+• В выборе значка больше не появляются приложения, которые только притворяются пакетом значков (например, калькулятор со своими вариантами значка): показываются только настоящие пакеты, и сверху видно, из какого пакета картинки.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.9.1 · 2026-12-05
+Fixed:
+• Choosing an icon no longer shows apps that only pretend to be icon packs (such as a calculator with its own icon variants): only real packs are listed, and the pack's name is shown above its pictures.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.9.1/Blockset-0.9.1.apk" length="4396380" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="83eae40c39d57f9b756ada5442234d3c17dab6415a19eaf9319a27bea1c876dd"/>
+    </item>
+    <item>
       <title>Blockset 0.9.0</title>
       <pubDate>Sat, 05 Dec 2026 10:21:04 -0000</pubDate>
       <sparkle:version>147</sparkle:version>
