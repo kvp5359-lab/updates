@@ -3,6 +3,32 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.12</title>
+      <pubDate>Sat, 05 Dec 2026 17:34:51 -0000</pubDate>
+      <sparkle:version>298</sparkle:version>
+      <sparkle:shortVersionString>0.7.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.12 · 2026-12-05
+Добавлено:
+• «Чтение»: текст можно слушать по предложениям — значок наушников вверху. Собери свой порядок из шагов: например, предложение по-русски, потом по-английски помедленнее, потом пауза, чтобы повторить вслух. Есть готовые варианты, у каждого шага своя скорость, пауза и голос. Текущее предложение подсвечено, звук идёт и с погашенным экраном.
+• Живой голос для прослушивания — по подписке или со своим ключом Gemini; голос телефона — бесплатно и без сети. Каждое предложение озвучивается один раз, повторы ничего не стоят.
+Изменено:
+• Урок дня: шаг «Чтение» сначала открывает выбор — сверху книга, которую ты читаешь по теме, ниже другие тексты темы. Из книги можно вернуться к выбору и взять другую.
+• Бластер и Гонка: новый стартовый экран в стиле приложения — скорость плашками с рекордом у каждой. Сверху видна тема игры: её можно сменить или убрать крестиком, не меняя тему на «Сегодня».
+• Новый значок приложения — осьминог с буквами «A» и «Я».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.12 · 2026-12-05
+Added:
+• «Reading»: listen to a text sentence by sentence — the headphones at the top. Build your own order of steps: say, a sentence in Russian, then in English a little slower, then a pause to repeat it aloud. There are ready sets, and each step has its own speed, pause and voice. The sentence playing is lit, and the sound goes on with the screen off.
+• A live voice for listening — by subscription or with your own Gemini key; the phone’s voice is free and works offline. Each sentence is voiced once, repeats cost nothing.
+Changed:
+• The day’s lesson: the «Reading» step first opens a choice — the book you’re reading on the topic on top, the topic’s other texts under it. From the book you can go back to the choice and take another.
+• Blaster and Race: a new start screen in the app’s look — the speed as tiles, each with its record. The game’s topic is on top: change it or take it off with the cross, without changing the topic on «Today».
+• A new app icon — an octopus holding the letters «A» and «Я».
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.12/LanguageApp-0.7.12.apk" length="82653467" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="345295962e2299de5a0ad64ef816af4d15d5d835af8c8393cdffacfeee8d2fa7"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.11</title>
       <pubDate>Sat, 05 Dec 2026 10:55:53 -0000</pubDate>
       <sparkle:version>293</sparkle:version>
