@@ -3,6 +3,38 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.8.9</title>
+      <pubDate>Sat, 05 Dec 2026 07:34:36 -0000</pubDate>
+      <sparkle:version>144</sparkle:version>
+      <sparkle:shortVersionString>0.8.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.9 · 2026-12-05
+Изменено:
+• Меню значка и кнопки «Убрать» / «Удалить» выглядят как открытая папка, в стиле твоих блоков; страница под меню размыта.
+• Меню значка плавно переключается между ярлыками и действиями.
+• В поиске лучшее совпадение больше не стоит отдельной строкой сверху: оно первое среди найденных значков и подсвечено, Enter по-прежнему открывает его.
+Исправлено:
+• Приложение, открытое из поиска нажатием на значок, закрывает поиск и запоминает запрос — как по Enter.
+• Меню значка открывается сразу целиком, а не пустой полоской, которая потом вырастает.
+• «Удалить» для приложения из рабочего профиля или второй копии предлагает удалить именно его, а не основное.
+• «Недавние» с «Только тех, кого нет на странице» больше не прячут рабочую копию приложения, если на странице стоит личная (и наоборот).
+• У значка, вынесенного из «Недавних», нет «Убрать»: убирать его оттуда нечего.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.9 · 2026-12-05
+Changed:
+• The icon menu and the «Remove» / «Uninstall» buttons look like an open folder, in your blocks' style, with the page blurred under the menu.
+• The icon menu switches smoothly between shortcuts and actions.
+• In search the best match no longer sits in its own row on top: it's the first of the found icons, lit up, and Enter still opens it.
+Fixed:
+• An app opened from search by tapping its icon closes the search and remembers the query — as Enter does.
+• The icon menu opens whole at once, not as an empty strip that then grows.
+• «Uninstall» for a work-profile app or a second copy offers to uninstall that one, not the main app.
+• «Recent» with «Only those not on the page» no longer hides an app's work copy when the personal one is on the page (and the other way round).
+• An icon carried out of «Recent» has no «Remove»: there's nothing to take it out of.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.8.9/Blockset-0.8.9.apk" length="4363612" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="ca0bd5970cea07afe659d74e600dc150708392d2d57aeadb5c59e1ac1ab01d6b"/>
+    </item>
+    <item>
       <title>Blockset 0.8.8</title>
       <pubDate>Sat, 05 Dec 2026 06:49:08 -0000</pubDate>
       <sparkle:version>140</sparkle:version>
