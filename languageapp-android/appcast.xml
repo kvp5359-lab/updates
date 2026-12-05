@@ -3,6 +3,24 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.10</title>
+      <pubDate>Sat, 05 Dec 2026 10:36:26 -0000</pubDate>
+      <sparkle:version>291</sparkle:version>
+      <sparkle:shortVersionString>0.7.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.10 · 2026-12-05
+Добавлено:
+• Тема для всего приложения: сверху на «Сегодня» выбираешь тему (или создаёшь новую прямо там) — и «Учить», урок дня, «Чтение», «Слова», игры, текст от нейросети и разговор идут по ней. В «Чтении» отбор по теме можно снять крестиком, новые тексты сами попадают в тему. «Без темы» — всё как раньше.
+• В «Чтении» над списком можно выбрать «Записи» — тексты из твоих записей — и «От нейросети» — тексты, которые написала нейросеть. Видны только те виды, что есть в библиотеке.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.10 · 2026-12-05
+Added:
+• One topic for the whole app: pick it at the top of «Today» (or make a new one right there) — and «Learn», the day’s lesson, «Reading», «Words», games, the AI’s text and conversation follow it. In «Reading» the topic filter goes with a cross, and new texts join the topic by themselves. «No topic» — everything as before.
+• In «Reading» you can pick «Recordings» — texts from your recordings — and «From AI» — texts the AI wrote — above the list. Only the kinds the library has are shown.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.10/LanguageApp-0.7.10.apk" length="82477807" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="fdf204e8e64da0739df03a3c82318b08d0445845196d9553c875960169e48bb1"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.9</title>
       <pubDate>Sat, 05 Dec 2026 09:08:04 -0000</pubDate>
       <sparkle:version>285</sparkle:version>
