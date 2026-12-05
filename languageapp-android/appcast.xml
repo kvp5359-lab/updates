@@ -3,6 +3,30 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.9</title>
+      <pubDate>Sat, 05 Dec 2026 09:08:04 -0000</pubDate>
+      <sparkle:version>285</sparkle:version>
+      <sparkle:shortVersionString>0.7.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.9 · 2026-12-05
+Добавлено:
+• «Записать» в кнопке «Добавить» в «Чтении».
+• В тексте из записи кнопка ▶ включает звук с того места, где читаешь.
+• ✦ «Предложи слова» в любом тексте: нейросеть выбирает фразы и новые слова из того места, где читаешь, а ты отмечаешь, что взять в словарь.
+Изменено:
+• Записи голоса теперь живут в «Чтении»: скажи что-нибудь — и из записи получится текст для чтения, с переводом под ним. Сказал по-русски — текстом станет перевод на изучаемый язык. Пока текст готовится, запись видна строкой вверху библиотеки. Отдельные разделы «Речь» и «Архив» убраны, прежние записи тоже стали текстами.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.9 · 2026-12-05
+Added:
+• «Record» in the «Add» button in «Reading».
+• In a text made of a recording, ▶ plays the sound from where you read.
+• ✦ «Suggest words» in any text: the AI picks phrases and new words from where you read, and you tick what goes into the dictionary.
+Changed:
+• Voice recordings now live in «Reading»: say something and the recording becomes a text to read, with its translation under it. Said in your own language — the text is its translation into the language you learn. While the text is being made, the recording is a line at the top of the library. The «Speech» and «Archive» sections are gone; earlier recordings became texts too.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.9/LanguageApp-0.7.9.apk" length="82461423" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="6a6da49dea0104890ea04d2265c99744c518bebfba7dede3fac7ee62851e4c06"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.8</title>
       <pubDate>Sat, 05 Dec 2026 08:09:55 -0000</pubDate>
       <sparkle:version>280</sparkle:version>
