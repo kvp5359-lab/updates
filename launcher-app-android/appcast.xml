@@ -3,6 +3,28 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.9.0</title>
+      <pubDate>Sat, 05 Dec 2026 10:21:04 -0000</pubDate>
+      <sparkle:version>147</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.9.0 · 2026-12-05
+Добавлено:
+• Пакеты значков: поставь любой пакет из Google Play или F-Droid и выбери его в «Оформлении режима» → «Пакет значков». Приложения, которых нет в пакете, остаются со своими значками.
+• Свой значок для любого приложения: меню значка → «Значок» — картинка из любого пакета, фото из галереи или «Как было». Работает во всех режимах; значок из пакета переезжает и на другие телефоны.
+Исправлено:
+• Меню значка внутри открытой папки больше не накладывается на неё стеклом на стекло: папка под меню размывается, как страница.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.9.0 · 2026-12-05
+Added:
+• Icon packs: install any pack from Google Play or F-Droid and pick it in the mode's look → «Icon pack». Apps the pack doesn't cover keep their own icons.
+• Your own icon for any app: the icon's menu → «Icon» — a picture from any pack, a photo from the gallery, or «As it was». Works in every mode; an icon from a pack follows you to other phones.
+Fixed:
+• An icon menu inside an open folder no longer lies glass on glass over it: the folder goes out of focus under the menu, as the page does.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.9.0/Blockset-0.9.0.apk" length="4396380" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="159e5eb4cd52855cb8bace67932ed54242a30bba5b136feb2686e59422a2f75b"/>
+    </item>
+    <item>
       <title>Blockset 0.8.9</title>
       <pubDate>Sat, 05 Dec 2026 07:34:36 -0000</pubDate>
       <sparkle:version>144</sparkle:version>
