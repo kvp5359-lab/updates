@@ -3,6 +3,22 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.14</title>
+      <pubDate>Sat, 05 Dec 2026 21:55:54 -0000</pubDate>
+      <sparkle:version>308</sparkle:version>
+      <sparkle:shortVersionString>0.7.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.14 · 2026-12-05
+Исправлено:
+• «Слушать текст»: в диалогах и пьесах имя перед репликой («Leo:») больше не произносится — оно видно в тексте, а звучит только сама реплика. В новых диалогах от нейросети это работает для любых имён, даже из нескольких слов.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.14 · 2026-12-05
+Fixed:
+• «Listen to the text»: in dialogues and plays the name before a line («Leo:») is no longer spoken — it stays in the text, only the line itself sounds. In new dialogues written by the AI this works for any name, even one of several words.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.14/LanguageApp-0.7.14.apk" length="82751771" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="c733231513b57928bb3f47e11d315ce009c45ea7d8a2e1fa7b94dac64675523d"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.13</title>
       <pubDate>Sat, 05 Dec 2026 18:58:44 -0000</pubDate>
       <sparkle:version>305</sparkle:version>
