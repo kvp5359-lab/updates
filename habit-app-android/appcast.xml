@@ -3,6 +3,66 @@
   <channel>
     <title>Привычки</title>
     <item>
+      <title>Привычки 0.8.2</title>
+      <pubDate>Sat, 05 Dec 2026 10:13:56 -0000</pubDate>
+      <sparkle:version>92</sparkle:version>
+      <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.2 · 2026-12-05
+Добавлено:
+• Больше вариантов переноса привычки: через час, сегодня вечером, завтра утром или в то же время, послезавтра, через неделю — одним нажатием.
+• Список всех привычек, включая архивные, — в Настройках, «Все привычки».
+Изменено:
+• Синхронизация после каждого нажатия стала легче: уходит только изменённое, а не всё подряд.
+• Родитель отмечает привычку ребёнка сразу, без перезагрузки экрана; без интернета об этом скажут, а не потеряют отметку молча.
+• Задача переносится так же, как привычка: через час, вечером, завтра, на выходные или на любой день — и её время больше не стирается. В напоминании о задаче появилась кнопка «Перенести».
+• В «Плане» по дням касание открывает карточку привычки или задачи с большой кнопкой «Сделано», а не отмечает сразу — случайное касание при прокрутке ничего не испортит. Удержание открывает страницу.
+• В виджете отмечает кружок, а касание названия открывает привычку в приложении.
+• Удаление слова, желания и «Убрать из семьи» теперь спрашивают «Точно?».
+• Если синхронизация не работает, на «Сегодня» появляется строка об этом, а не только в Настройках.
+• Поручения, которые ты дал ребёнку, видны в его карточке.
+Исправлено:
+• После перезагрузки телефона или смены часового пояса напоминания и блокировки снова приходят вовремя, не дожидаясь, пока откроешь приложение.
+• После полуночи «Сегодня», «План» и виджет сами переходят на новый день.
+• Повторяющаяся задача, закрытая сразу на двух устройствах, больше не раздваивается.
+• После выхода из аккаунта на телефоне остаются твои записи в семье.
+• При повороте экрана не пропадает открытая страница и недописанный текст.
+• Редактор привычки спрашивает, сохранить ли изменения, если выйти не сохранив.
+• Будущий день больше нельзя отметить сделанным, а перенести — только на сегодня и дальше.
+• Правка покупки больше не сбивает её дату.
+• Покупку больше нельзя создать без семьи — её всё равно было негде увидеть.
+• Купленное вчера уходит из списка (а еженедельное возвращается), даже если не открывать «Семью».
+• Тексты: «3 раза в неделю» вместо «3 раз», «раз в 5 недель», «во время привычки», «Сегодня день рождения: Саша» без ошибки в падеже; «не сделано» и «пропуск» больше не путаются; задачи ребёнку называются задачами, а не поручениями; надписи без «сделал(а)».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.2 · 2026-12-05
+Added:
+• More ways to move a habit: in an hour, tonight, tomorrow morning or at the same time, the day after, in a week — in one tap.
+• A list of all habits, archived ones included — in Settings, “All habits”.
+Changed:
+• Syncing after each tap is lighter: only what changed goes up.
+• A parent marks a child's habit at once, without reloading the screen; offline, you're told instead of the mark being lost silently.
+• A task moves the same way as a habit: in an hour, tonight, tomorrow, the weekend or any day — and its time is no longer wiped. A task's reminder now has “Move”.
+• In “Plan” by day, a tap opens the habit's or task's card with a big “Done” instead of marking at once — a stray touch while scrolling spoils nothing. Holding opens the page.
+• In the widget the circle marks, and tapping the name opens the habit in the app.
+• Deleting a word or a wish and “Remove from family” now ask first.
+• When syncing doesn't work, “Today” shows a line about it, not only Settings.
+• Chores you gave a child show on their card.
+Fixed:
+• Reminders and locks come on time again after a phone restart or a time zone change, without opening the app first.
+• After midnight, “Today”, “Plan” and the widget move to the new day by themselves.
+• A repeating task closed on two devices at once no longer splits in two.
+• Signing out keeps your own family records on the phone.
+• Turning the screen no longer loses the open page or text you were typing.
+• The habit editor asks whether to save when you leave with changes.
+• A day still to come can no longer be marked done, and moves go only to today and later.
+• Editing a purchase no longer shifts its date.
+• A purchase can no longer be made without a family — it had nowhere to show.
+• Things bought yesterday leave the list (weekly ones come back) even without opening “Family”.
+• Russian texts: plural forms, cases and wording made consistent.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/habit-app-android-0.8.2/habit-app-0.8.2.apk" length="61678640" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="467adf377fa1a01b5f995563761612f27047e8615469c1a180f9093679087055"/>
+    </item>
+    <item>
       <title>Привычки 0.8.1</title>
       <pubDate>Sat, 05 Dec 2026 06:31:23 -0000</pubDate>
       <sparkle:version>87</sparkle:version>
