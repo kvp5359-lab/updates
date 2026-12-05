@@ -3,6 +3,30 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.12.0</title>
+      <pubDate>Sat, 05 Dec 2026 18:23:07 -0000</pubDate>
+      <sparkle:version>160</sparkle:version>
+      <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.12.0 · 2026-12-05
+Добавлено:
+• «Минимализм»: переключатель «Значки» (раздел «Текст») — маленький одноцветный значок перед каждым названием, высотой с буквы, у папок — значок папки.
+• «Минимализм»: переключатель «Папки жирнее» в настройках страницы (раздел «Текст») — названия папок жирным, приложения на ступень тоньше.
+Исправлено:
+• «Минимализм»: стрелка у папки стоит по центру букв, а не ниже.
+• «Минимализм»: папка подсвечивается, когда над ней держишь перетаскиваемое приложение, — сразу видно, что оно попадёт внутрь.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.12.0 · 2026-12-05
+Added:
+• «Minimal»: an «Icons» switch («Text») — a small one-color icon before each name, as tall as the letters; folders get a folder icon.
+• «Minimal»: a «Bolder folders» switch in the page's settings («Text») — folder names in bold, apps a step lighter.
+Fixed:
+• «Minimal»: a folder's arrow sits centred on the letters, not below.
+• «Minimal»: a folder lights up while you hold a dragged app over it, so it's clear the app will go inside.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.12.0/Blockset-0.12.0.apk" length="4445536" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="c70b25de50afa690929b97116e75fa3d978d1f49168f14ad005fe6b5dd9e70b3"/>
+    </item>
+    <item>
       <title>Blockset 0.11.0</title>
       <pubDate>Sat, 05 Dec 2026 17:22:10 -0000</pubDate>
       <sparkle:version>156</sparkle:version>
