@@ -3,6 +3,26 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.14.0</title>
+      <pubDate>Sat, 05 Dec 2026 22:12:56 -0000</pubDate>
+      <sparkle:version>166</sparkle:version>
+      <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.14.0 · 2026-12-05
+Добавлено:
+• Список твоих приложений переезжает между телефонами вместе с раскладкой. На новом телефоне приложения, которых там ещё нет, стоят на своих местах бледными; нажатие открывает их страницу в Google Play, после установки значок становится обычным.
+• В списке всех приложений внизу — раздел «С других телефонов»: что есть на твоих других телефонах, но не здесь. Ненужное убирается через меню значка → «Убрать из списка».
+• Защищённое пространство (Android 15 и новее): его приложения — в своём разделе внизу списка всех приложений, со значком-замком. Там же оно открывается и закрывается. Его приложения можно перетащить на главный экран: пока пространство закрыто, их там не видно, а одиночный значок становится замком, который его открывает.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.14.0 · 2026-12-05
+Added:
+• Your list of apps moves between phones along with the layout. On a new phone, apps it doesn't have yet stay in their places, pale; a tap opens their page in Google Play, and once installed the icon turns normal.
+• At the bottom of the list of all apps — «From other phones»: what your other phones have and this one doesn't. Remove what you don't need with the icon's menu → «Remove from list».
+• Private space (Android 15 and later): its apps are in their own section at the bottom of the list of all apps, with a padlock on the icon. It opens and locks right there. Its apps can be dragged to the home screen: while the space is locked they aren't shown, and a single icon turns into a padlock that opens it.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.14.0/Blockset-0.14.0.apk" length="4494720" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="c9afc090763bdeca4b8eb9ba566bd82b7ff9af06febfac6bb9ac487bdc2c7ef7"/>
+    </item>
+    <item>
       <title>Blockset 0.13.0</title>
       <pubDate>Sat, 05 Dec 2026 21:32:50 -0000</pubDate>
       <sparkle:version>162</sparkle:version>
