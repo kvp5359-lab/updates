@@ -3,6 +3,42 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.8.8</title>
+      <pubDate>Sat, 05 Dec 2026 06:49:08 -0000</pubDate>
+      <sparkle:version>140</sparkle:version>
+      <sparkle:shortVersionString>0.8.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.8 · 2026-12-05
+Добавлено:
+• Обои чуть сдвигаются, когда листаешь страницы, как на обычном главном экране.
+• Обои можно приглушить или сделать темнее для всего режима: «Оформление режима» → «Обои». На тёмных обоях названия читаются легче.
+• Пока тащишь значок, экран чуть уменьшается, а сверху появляются «Убрать» и «Удалить» в стиле твоих блоков, как на Pixel. Брось значок на «Убрать» — он уйдёт с экрана или из блока (8 секунд можно отменить), на «Удалить» — телефон предложит удалить приложение.
+• «Недавние» могут показывать только те приложения, которых нет на этой странице ни в блоках, ни отдельными значками (из папок-плиток — показывают): настройки блока → «Только тех, кого нет на странице».
+Изменено:
+• «Недавние» обновляются через секунду после нажатия, а не сразу: значок не прыгает под пальцем, пока открывается приложение.
+• Меню значка стало короче: сначала только ярлыки приложения, а «Действия» (убрать, настроить, сведения, удалить…) открываются строкой под ними — списком, как и ярлыки.
+• В меню отдельного значка больше нет «Настроить» и «Размер и место»: настраивать там нечего, а переносится значок и так — зажми и веди.
+Исправлено:
+• На заполненной странице снова можно менять настройки блока, которые не трогают его размер (раньше отвечало «Не помещается на экран»).
+• Значок снова можно вытащить из блока, где значки мелкие или стоят внахлёст: зажми его и веди пальцем.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.8 · 2026-12-05
+Added:
+• The wallpaper slides a little as you swipe between pages, like on a regular home screen.
+• The wallpaper can be dimmed or darkened for the whole mode: «Mode look» → «Wallpaper». Names read easier over a busy picture.
+• While you drag an icon, the screen shrinks a little and «Remove» and «Uninstall» appear at the top in your blocks' style, as on a Pixel. Drop it on «Remove» to take it off the screen or out of its block (undo for 8 seconds), on «Uninstall» to have the phone offer to uninstall the app.
+• «Recent» can show only apps that aren't on this page already, in blocks or as lone icons (ones inside folder tiles still show): block settings → «Only those not on the page».
+Changed:
+• «Recent» updates a second after a tap instead of at once: the icon doesn't jump under your finger while the app opens.
+• The icon menu is shorter: first just the app's shortcuts, with «Actions» (remove, customize, info, uninstall…) opening from a line under them — as a list, like the shortcuts.
+• A lone icon's menu no longer has «Customize» and «Size and place»: there is nothing to set, and it moves anyway — hold it and drag.
+Fixed:
+• On a full page, block settings that don't change its size work again (they used to say it doesn't fit).
+• An icon can be pulled out of a block with small or overlapping icons again: hold it and move your finger.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.8.8/Blockset-0.8.8.apk" length="4363612" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="21784a9eea9fb2b241c5ec6335b3522781fc498b77ab443eedfcd74a915cf0a9"/>
+    </item>
+    <item>
       <title>Blockset 0.8.7</title>
       <pubDate>Fri, 04 Dec 2026 23:53:01 -0000</pubDate>
       <sparkle:version>133</sparkle:version>
