@@ -3,6 +3,22 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.13.0</title>
+      <pubDate>Sat, 05 Dec 2026 21:32:50 -0000</pubDate>
+      <sparkle:version>162</sparkle:version>
+      <sparkle:shortVersionString>0.13.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.13.0 · 2026-12-05
+Добавлено:
+• «Минимализм»: режим «История» (настройки страницы → «Список» → «История») — вместо своего списка последние открытые приложения, новые сверху, сколько помещается на экране. Вид тот же: шрифт, значки, часы. Свой список с папками не пропадает и возвращается в «Свои». Лишнее убирается через меню названия → «Не показывать здесь» или в настройках → «Не показывать».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.13.0 · 2026-12-05
+Added:
+• «Minimal»: a «History» mode (page settings → «List» → «History») — instead of your own list, the apps you opened last, newest on top, as many as fit on the screen. Same look: font, icons, clock. Your own list with folders stays and comes back with «Own». Hide an app with its menu → «Don't show here» or in the settings → «Don't show».
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.13.0/Blockset-0.13.0.apk" length="4461920" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="9839f54aebfabbc9d51bbcf2852928395dd1c8d767204239b496e07c330f0f33"/>
+    </item>
+    <item>
       <title>Blockset 0.12.0</title>
       <pubDate>Sat, 05 Dec 2026 18:23:07 -0000</pubDate>
       <sparkle:version>160</sparkle:version>
