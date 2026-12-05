@@ -3,6 +3,26 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.10.0</title>
+      <pubDate>Sat, 05 Dec 2026 16:54:14 -0000</pubDate>
+      <sparkle:version>154</sparkle:version>
+      <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.10.0 · 2026-12-05
+Добавлено:
+• Три дизайна страницы «Минимализм»: «Тихий» (как было), «Код» (моноширинный шрифт, строчные буквы, список внизу) и «Столбик» (узкий жирный шрифт, прописные буквы, часы над минутами). Выбор — в настройках страницы, раздел «Дизайн».
+• В дизайне можно поменять шрифт (только шрифты телефона), насыщенность, размер, буквы, вид часов и где стоит список. Под датой можно показывать время следующего будильника.
+• Папки на странице «Минимализм»: строка-название, по нажатию папка открывается на месте списка — остальное прячется, сверху бледное название, под ним приложения. Закрыть — нажать на название, «Назад» или на пустое место; при перелистывании страницы папка закрывается сама. В открытой папке приложения можно переставлять перетаскиванием, а вынесенное за её пределы — бросить в любое место списка. Создать — «Новая папка» в настройках страницы; приложение можно перетащить на папку прямо на экране.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.10.0 · 2026-12-05
+Added:
+• Three designs for the «Minimal» page: Quiet (as before), Code (monospace, lowercase, the list at the bottom) and Column (condensed bold, uppercase, hours over minutes). Pick one in the page's settings under «Design».
+• Within a design you can change the font (only the phone's own fonts), weight, size, letter case, clock style and where the list sits. The next alarm can be shown under the date.
+• Folders on the «Minimal» page: tap a folder's name and it takes the list's place — the rest hides, the name stays on top, paler, with its apps under it. Tap the name, press Back or tap an empty spot to close it; it also closes when you swipe to another page. Inside an open folder apps can be reordered by dragging, and one dragged out of it can be dropped anywhere in the list. Create one with «New folder» in the page's settings, or drag an app onto a folder right on the screen.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.10.0/Blockset-0.10.0.apk" length="4429148" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="fa72299f04b3aeb1b08762aad4eebd10b245d2a0eff71a54fc5d51e94f43cc34"/>
+    </item>
+    <item>
       <title>Blockset 0.9.1</title>
       <pubDate>Sat, 05 Dec 2026 10:29:04 -0000</pubDate>
       <sparkle:version>149</sparkle:version>
