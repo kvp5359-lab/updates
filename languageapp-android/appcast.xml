@@ -3,6 +3,22 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.11</title>
+      <pubDate>Sat, 05 Dec 2026 10:55:53 -0000</pubDate>
+      <sparkle:version>293</sparkle:version>
+      <sparkle:shortVersionString>0.7.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.11 · 2026-12-05
+Добавлено:
+• Запись называется сама по тому, что было сказано: нейросеть даёт короткое название вроде «У врача», без неё — первые слова. Название видно сразу после «Стоп», своё можно вписать как раньше.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.11 · 2026-12-05
+Added:
+• A recording names itself by what was said: the AI gives a short title like «At the doctor», without it — the first words. The name shows right after «Stop», and you can still type your own.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.11/LanguageApp-0.7.11.apk" length="82494187" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="a9549a55f6dffbe9e88eaa8887230ccbfa5d97bee90e9cfb442653ba0abb06e9"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.10</title>
       <pubDate>Sat, 05 Dec 2026 10:36:26 -0000</pubDate>
       <sparkle:version>291</sparkle:version>
