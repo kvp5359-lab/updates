@@ -3,6 +3,36 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.18</title>
+      <pubDate>Sun, 06 Dec 2026 14:28:19 -0000</pubDate>
+      <sparkle:version>332</sparkle:version>
+      <sparkle:shortVersionString>0.7.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.18 · 2026-12-06
+Изменено:
+• «Слова»: шапка короче — поиск, микрофон и «＋» в строке с заголовком, статусы — цветными плашками в одну строку, «Фильтры» — первой кнопкой в ряду тем. Списку слов досталось больше места.
+• Цвета статусов стали понятнее: новое — синий, учу — оранжевый, знаю — зелёный; у слова статус — цветная полоска слева.
+• Выбрана тема — она не повторяется у каждого слова в «Словах» и у каждой книги в «Чтении».
+• В «Чтении» обложка книги стоит посередине строки, а не прижата кверху.
+Удалено:
+• Кнопка ✦ «Предложи слова» в тексте: слова и фразы добавляются нажатием на них.
+Исправлено:
+• «Слушать текст» с живым голосом: если Google на миг не ответил, приложение пробует ещё раз, а голос телефона больше не остаётся у предложения навсегда — в следующий раз оно снова звучит живым. Уже озвученные так предложения исправит «Удалить звук» в меню книги.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.18 · 2026-12-06
+Changed:
+• «Words»: a shorter head — search, the mic and «＋» in the title's row, the states as colour pills in one line, «Filters» first in the topics' row. The list gets more room.
+• The states' colours are clearer: new — blue, learning — orange, known — green; a word shows its state as a colour stripe on the left.
+• A topic chosen isn't repeated on every word in «Words» and on every book in «Reading».
+• In «Reading» a book's cover sits in the middle of its row, not pressed to the top.
+Removed:
+• The ✦ «Suggest words» button in a text: words and phrases are added by tapping them.
+Fixed:
+• «Listen to the text» with the live voice: if Google doesn't answer for a moment the app tries again, and the phone's voice no longer stays with a sentence for good — next time it sounds live again. Sentences already voiced that way are fixed by «Delete sound» in the book's menu.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.18/LanguageApp-0.7.18.apk" length="82800923" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="1bc5d134a8f814a45bcf6272be09e1b07dae5f5cc9d4276884f939b50b3267c4"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.17</title>
       <pubDate>Sun, 06 Dec 2026 11:13:30 -0000</pubDate>
       <sparkle:version>328</sparkle:version>
