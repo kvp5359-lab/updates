@@ -3,6 +3,24 @@
   <channel>
     <title>Привычки</title>
     <item>
+      <title>Привычки 0.8.6</title>
+      <pubDate>Sun, 06 Dec 2026 21:01:39 -0000</pubDate>
+      <sparkle:version>101</sparkle:version>
+      <sparkle:shortVersionString>0.8.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.6 · 2026-12-06
+Изменено:
+• Перелистывание дней на «Сегодня» стало наглядным: список едет за пальцем, а новый день въезжает сбоку — завтра справа, вчера слева.
+• В уведомлении о привычке вместо «Через 10 минут» теперь «Пропустить»: день отмечается пропущенным, серия не прерывается. У дел кнопка «Через 10 минут» осталась.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.6 · 2026-12-06
+Changed:
+• Turning days on Today is now clear: the list follows your finger and the new day slides in from the side — tomorrow from the right, yesterday from the left.
+• A habit's notification now offers “Skip” instead of “In 10 minutes”: the day is marked skipped and the streak stays. Tasks keep “In 10 minutes”.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/habit-app-android-0.8.6/habit-app-0.8.6.apk" length="61695024" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="3aad25056a3106941cb2b97dd72c1a906b0392ca74100dbafd834fd47b385c20"/>
+    </item>
+    <item>
       <title>Привычки 0.8.5</title>
       <pubDate>Sun, 06 Dec 2026 08:53:02 -0000</pubDate>
       <sparkle:version>98</sparkle:version>
