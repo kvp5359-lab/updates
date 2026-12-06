@@ -3,6 +3,26 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.16.0</title>
+      <pubDate>Sun, 06 Dec 2026 08:28:17 -0000</pubDate>
+      <sparkle:version>175</sparkle:version>
+      <sparkle:shortVersionString>0.16.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.16.0 · 2026-12-06
+Добавлено:
+• «Минимализм»: разделители — короткие линии, чтобы делить список на группы. Долгое нажатие на пустом месте → «Разделитель» — он встанет там, где ты нажал. Подержи разделитель и веди пальцем, чтобы передвинуть; долгое нажатие без движения — «Убрать разделитель». Их видно и в настройках страницы, в списке приложений.
+Исправлено:
+• Одноцветные значки: логотип из нескольких цветов (как у Цифра Банка) больше не сливается в сплошной квадрат — его части разделены тонким зазором. Т-Банк снова выглядит как раньше.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.16.0 · 2026-12-06
+Added:
+• «Minimal»: dividers — short lines that split the list into groups. Long-press an empty place → «Divider»: it goes where you pressed. Hold it and move your finger to move it; hold without moving to remove it.
+Fixed:
+• One-color icons: a logo of several colors no longer merges into a solid square — its parts are split by a thin gap.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.16.0/Blockset-0.16.0.apk" length="4511104" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="d62f817d67cb92bca41eef31f4016deefe5a84726b8ae9da5bcca57fe22787fa"/>
+    </item>
+    <item>
       <title>Blockset 0.15.1</title>
       <pubDate>Sun, 06 Dec 2026 07:32:06 -0000</pubDate>
       <sparkle:version>170</sparkle:version>
