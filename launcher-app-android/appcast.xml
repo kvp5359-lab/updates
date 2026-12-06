@@ -3,6 +3,22 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.17.2</title>
+      <pubDate>Sun, 06 Dec 2026 16:16:49 -0000</pubDate>
+      <sparkle:version>184</sparkle:version>
+      <sparkle:shortVersionString>0.17.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.17.2 · 2026-12-06
+Добавлено:
+• Новый блок «Список» — названия приложений и папок текстом, как на странице «Минимализм», только без часов. Его можно поставить рядом с другими блоками. Настройки те же: дизайн, шрифт, размер, значки, папки, разделители, «История». Добавить: долгое нажатие на пустом месте → «Добавить блок» → «Список».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.17.2 · 2026-12-06
+Added:
+• A new «List» block: names of apps and folders as text, like the «Minimal» page, without the clock, next to your other blocks. Same settings: design, font, size, icons, folders, dividers, «History». Add it: long press an empty place → «Add block» → «List».
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.17.2/Blockset-0.17.2.apk" length="4527688" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="70010319270216c3d9206e17c23d8ca307ddb03dec66cb4e48cd70879d056ac1"/>
+    </item>
+    <item>
       <title>Blockset 0.17.1</title>
       <pubDate>Sun, 06 Dec 2026 13:49:44 -0000</pubDate>
       <sparkle:version>182</sparkle:version>
