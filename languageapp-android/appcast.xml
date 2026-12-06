@@ -3,6 +3,26 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.17</title>
+      <pubDate>Sun, 06 Dec 2026 11:13:30 -0000</pubDate>
+      <sparkle:version>328</sparkle:version>
+      <sparkle:shortVersionString>0.7.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.17 · 2026-12-06
+Исправлено:
+• «Слушать текст»: в тексте видно, докуда будет прослушивание, а в плеере — «стр. 2 из 5» по выбранному куску. Дошёл до конца — пауза на этом месте: ▶ или больше страниц в «Сколько слушать» продолжают дальше, а не с начала книги.
+• «Слушать текст» запоминает предложение, на котором ты остановился: в следующий раз продолжит с него, а не с начала абзаца.
+• Скорость в «Слушать текст» — у шага или общая в плеере — меняется сразу, на том, что звучит.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.17 · 2026-12-06
+Fixed:
+• «Listen to the text»: the text shows where the listening will stop, and the player — «page 2 of 5» of the chosen piece. At its end it pauses there: ▶ or more pages in «How much to listen» go on, not from the book's start.
+• «Listen to the text» remembers the sentence you stopped at: next time it goes on from it, not from the paragraph's start.
+• The speed in «Listen to the text» — a step's or the player's overall one — changes at once, on what is sounding.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.17/LanguageApp-0.7.17.apk" length="82817307" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="336191ba8882ff898a7868989a8526d89696daf73b8408f456712d4fa7f1afbd"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.16</title>
       <pubDate>Sun, 06 Dec 2026 08:57:40 -0000</pubDate>
       <sparkle:version>324</sparkle:version>
