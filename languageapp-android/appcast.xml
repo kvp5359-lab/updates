@@ -3,6 +3,48 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.15</title>
+      <pubDate>Sun, 06 Dec 2026 07:26:39 -0000</pubDate>
+      <sparkle:version>322</sparkle:version>
+      <sparkle:shortVersionString>0.7.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.15 · 2026-12-06
+Изменено:
+• «Сегодня» по-новому: урок дня — главная тёмная карточка, его части дорожкой (следующая выделена) и розовая кнопка «Дальше»; тема — плашкой под датой; сколько повторять — крупным числом; «Продолжить» — плитками с кольцом прочитанного.
+• «Бластер»: перед игрой можно выбрать жизни (1, 3, 5 или ∞) и время игры (пока есть жизни, 2 или 5 минут); с временем сверху идёт обратный отсчёт. Рекорд у каждого сочетания свой.
+• Конец игры оформлен по-новому: наклейка с кубком или флажком, крупный итог, рекорд на плашке, ошибки — аккуратной карточкой: слово и под ним перевод.
+• Библиотека: строка книги стала нагляднее — название жирным, тема на розовой плашке, справа кольцо с процентом прочитанного (прочитанная — зелёная галочка). Меню книги — долгим нажатием или нажатием на кольцо.
+• «Пары»: угаданная пара зеленеет, подпрыгивает и тает, а неверная краснеет и трясётся — сразу видно, угадал или нет.
+• «Собери из букв» (в «Учить» и играх): буква пропадает, когда все её повторы уже стоят в слове, а «Стереть» теперь сразу рядом со словом.
+• «Учить», «Вписать»: на клавиатуре снова работает микрофон — слово можно надиктовать.
+• Урок дня: в каждой его части справа вверху маленькая плашка — сколько осталось («ещё 8 упр.», «ещё 2 мин», «ещё 120 слов»); она заполняется по ходу, нажми — вернёшься к уроку.
+• «Учить», «Вписать»: кнопка проверки теперь прямо в поле — галочка справа, её не закрывает клавиатура.
+• Тему теперь легко удалить: значок корзины в конце строки в списке тем и вверху экрана темы. Слова остаются в словаре.
+• В библиотеке у текстов без обложки — от нейросети, из своей записи, своих — теперь аккуратная плитка размером с обложку книги со значком внутри, а не одинокий значок сбоку.
+Исправлено:
+• «Бластер»: камень под словом сверху теперь можно подстрелить — плашка со словом больше не перехватывает нажатие.
+• «Чтение»: перевод слова по нажатию больше не съезжает на соседнее («plenty — Лео»): когда нейросеть сбивается со счёта слов, приложение замечает это и ставит переводы на свои места. Уже разобранные куски так и останутся, исправление действует для новых.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.15 · 2026-12-06
+Changed:
+• «Today» redone: the day's lesson is the main dark card, its parts as a path (the next one highlighted) and a pink «Next» button; the topic is a pill under the date; what to review is a big number; «Continue» shows tiles with a read ring.
+• «Blaster»: before a game choose the lives (1, 3, 5 or ∞) and the game's time (while lives last, 2 or 5 minutes); timed, a countdown runs at the top. Each combination keeps its own record.
+• The end of a game has a new look: a sticker with a cup or a flag, the result large, the record on a pill, the mistakes as a neat card — the word with its translation under it.
+• Library: a book's row is clearer — a bold title, the topic on a pink chip, a ring with the percent read on the right (read through — a green tick). The book's menu — a long press or a tap on the ring.
+• «Pairs»: a matched pair turns green, jumps and melts away, a wrong one turns red and shakes — you see at once whether you got it.
+• «Build from letters» (in «Learn» and games): a letter disappears once all its repeats are in the word, and «Erase» now sits right next to the word.
+• «Learn», «Type it»: the keyboard's microphone works again — you can dictate the word.
+• The day's lesson: in each of its parts a small pill at the top right shows what's left («8 more exercises», «2 more min», «120 more words»); it fills as you go, tap it to return to the lesson.
+• «Learn», «Type it»: the check button is now right in the field — a tick on the right, the keyboard doesn't cover it.
+• A topic is now easy to delete: a bin at the end of its row in the list of topics and at the top of the topic's screen. The words stay in the dictionary.
+• In the library, texts with no cover — written by the AI, from your recording, your own — now show a neat cover-sized tile with an icon inside instead of a lone icon at the side.
+Fixed:
+• «Blaster»: a rock under the word at the top can be shot now — the word's plate no longer takes the tap.
+• «Reading»: a tapped word's translation no longer slips onto a neighbour («plenty — Leo»): when the AI loses count of the words, the app notices and puts the translations back in place. Pieces already prepared stay as they were; the fix works for new ones.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.15/LanguageApp-0.7.15.apk" length="82784539" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="02a55b1553f59faaf3448491f0c17d06630008dc2e89a8d305153e049ccd4aad"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.14</title>
       <pubDate>Sat, 05 Dec 2026 21:55:54 -0000</pubDate>
       <sparkle:version>308</sparkle:version>
