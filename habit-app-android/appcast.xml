@@ -3,6 +3,22 @@
   <channel>
     <title>Привычки</title>
     <item>
+      <title>Привычки 0.8.4</title>
+      <pubDate>Sun, 06 Dec 2026 07:51:51 -0000</pubDate>
+      <sparkle:version>96</sparkle:version>
+      <sparkle:shortVersionString>0.8.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.4 · 2026-12-06
+Изменено:
+• Просроченная задача видна сразу: её строка подкрашена красным, а на пометке — дата и время, на которые она была.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.4 · 2026-12-06
+Changed:
+• An overdue task stands out: its line is tinted red, and its mark shows the date and time it was due.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/habit-app-android-0.8.4/habit-app-0.8.4.apk" length="61695024" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="a9cd53b9b966110093d2ccb47d787914f34d912dcbfe5a29b07194037fe74aee"/>
+    </item>
+    <item>
       <title>Привычки 0.8.3</title>
       <pubDate>Sun, 06 Dec 2026 07:32:54 -0000</pubDate>
       <sparkle:version>94</sparkle:version>
