@@ -3,6 +3,30 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.17.3</title>
+      <pubDate>Sun, 06 Dec 2026 20:57:49 -0000</pubDate>
+      <sparkle:version>189</sparkle:version>
+      <sparkle:shortVersionString>0.17.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.17.3 · 2026-12-06
+Добавлено:
+• Быстрые действия приложения (беседа, контакт, «Новая вкладка») можно вынести на главный экран отдельным значком: в меню значка зажми действие и перетащи его на свободное место. Нажатие сразу открывает это действие, в углу — маленький значок приложения.
+Изменено:
+• В блоке «Список» долгое нажатие на названии приложения открывает меню, где есть «Настроить блок» и «Размер и место» — как у значков в других блоках.
+• В меню значка в блоке пункт «Настроить» теперь называется «Настроить блок» — понятно, что настраивается.
+• Новый блок встаёт, даже когда на странице мало места: он занимает самое большое свободное место, а дальше его можно растянуть за края. Раньше в таком случае было «На странице нет места».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.17.3 · 2026-12-06
+Added:
+• An app's quick actions (a chat, a contact, «New tab») can go on the home screen as their own icon: in the icon's menu hold an action and drag it to a free place. A tap opens that action straight away; the app's small icon sits in the corner.
+Changed:
+• In a «List» block a long press on an app's name opens a menu with «Block settings» and «Size and place», as icons in other blocks have.
+• In the menu of an icon in a block, «Settings» is now «Block settings», so it's clear what gets set.
+• A new block goes on the page even when there's little room: it takes the biggest free place, and you stretch it by its edges after. Before, it said «No room on the page».
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.17.3/Blockset-0.17.3.apk" length="4544072" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="7dfd560ca328ca6e71ce7088b60e6ab6387e1cdfdf59fde30704d0094dd57c09"/>
+    </item>
+    <item>
       <title>Blockset 0.17.2</title>
       <pubDate>Sun, 06 Dec 2026 16:16:49 -0000</pubDate>
       <sparkle:version>184</sparkle:version>
