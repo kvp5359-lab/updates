@@ -3,6 +3,26 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.15.0</title>
+      <pubDate>Sun, 06 Dec 2026 07:07:38 -0000</pubDate>
+      <sparkle:version>168</sparkle:version>
+      <sparkle:shortVersionString>0.15.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.15.0 · 2026-12-06
+Добавлено:
+• «Минимализм»: несколько приложений в одной строке через запятую. Перетащи приложение и отпусти справа от другого — оно встанет в его строку. Если строка не влезает в ширину экрана, конец переходит ниже. Вытащишь приложение между строк — оно снова встанет отдельно.
+Исправлено:
+• Одноцветные значки приложений без своей одноцветной версии (например, некоторых банков) больше не превращаются в белые квадраты: из значка берётся сам логотип.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.15.0 · 2026-12-06
+Added:
+• «Minimal»: several apps on one line, separated by commas. Drag an app and drop it to the right of another one — it joins that line. A line too wide for the screen wraps. Drag an app out between lines and it's on its own again.
+Fixed:
+• One-color icons of apps that have no one-color version of their own (some banks, for example) no longer turn into white squares: the logo is taken out of the icon.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.15.0/Blockset-0.15.0.apk" length="4494716" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="ebd88b49329abd956d8294b908f2c56d9119721c6e01dc873ac39e9448ae9571"/>
+    </item>
+    <item>
       <title>Blockset 0.14.0</title>
       <pubDate>Sat, 05 Dec 2026 22:12:56 -0000</pubDate>
       <sparkle:version>166</sparkle:version>
