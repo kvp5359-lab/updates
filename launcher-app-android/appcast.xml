@@ -3,6 +3,24 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.15.1</title>
+      <pubDate>Sun, 06 Dec 2026 07:32:06 -0000</pubDate>
+      <sparkle:version>170</sparkle:version>
+      <sparkle:shortVersionString>0.15.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.15.1 · 2026-12-06
+Исправлено:
+• «Минимализм»: приложение проще поставить в строку через запятую — достаточно отпустить его сразу правее названия, на любой высоте строки.
+• Одноцветные значки: логотип, лежащий на плашке внутри значка (как у Цифра Банка), больше не превращается в сплошной квадрат, а неяркий логотип (как у Т-Бизнеса) виден чётко.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.15.1 · 2026-12-06
+Fixed:
+• «Minimal»: putting an app on a line with a comma is easier — drop it just to the right of a name, anywhere along the line's height.
+• One-color icons: a logo sitting on a plate inside the icon no longer turns into a solid square, and a dim logo shows clearly.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.15.1/Blockset-0.15.1.apk" length="4494720" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="0ce73a5b4545eb0d1c05300a05461f7ff2939aabaac9b8c757607bdb0846eee8"/>
+    </item>
+    <item>
       <title>Blockset 0.15.0</title>
       <pubDate>Sun, 06 Dec 2026 07:07:38 -0000</pubDate>
       <sparkle:version>168</sparkle:version>
