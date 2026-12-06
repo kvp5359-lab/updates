@@ -3,6 +3,22 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.16</title>
+      <pubDate>Sun, 06 Dec 2026 08:57:40 -0000</pubDate>
+      <sparkle:version>324</sparkle:version>
+      <sparkle:shortVersionString>0.7.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.16 · 2026-12-06
+Добавлено:
+• Облако хранит и настройки: план урока дня, «Тему сейчас», шаги озвучки, задания «Учить» и выбор «Бластера». На втором телефоне всё будет настроено, как на первом.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.16 · 2026-12-06
+Added:
+• The cloud keeps settings too: the day's lesson plan, «Topic now», the listening steps, «Learn»'s tasks and «Blaster»'s choices. A second phone is set up like the first.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.16/LanguageApp-0.7.16.apk" length="82784543" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="d9f75e966309aeba4a589f887212e2bd6f061d1417ac1638283af65f94592d4d"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.15</title>
       <pubDate>Sun, 06 Dec 2026 07:26:39 -0000</pubDate>
       <sparkle:version>322</sparkle:version>
