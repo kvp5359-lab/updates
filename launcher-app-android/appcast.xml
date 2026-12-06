@@ -3,6 +3,30 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.17.1</title>
+      <pubDate>Sun, 06 Dec 2026 13:49:44 -0000</pubDate>
+      <sparkle:version>182</sparkle:version>
+      <sparkle:shortVersionString>0.17.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.17.1 · 2026-12-06
+Добавлено:
+• Счётчик на значке показывает, сколько непрочитанных пишет само приложение: если мессенджер присылает одно уведомление «10 сообщений», на значке будет 10, а не 1.
+• Если приложение само сообщает лаунчерам число непрочитанных, оно видно на значке, даже когда уведомлений в шторке нет. Так делают не все приложения.
+• «Настройки → Счётчики уведомлений → Сведения о приложении»: если в настройках телефона нельзя включить доступ к уведомлениям, там подсказано, как его открыть.
+Исправлено:
+• После выбора обоев кнопка «Домой» снова ведёт на главный экран, а не обратно в выбор обоев.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.17.1 · 2026-12-06
+Added:
+• The count on an icon shows how many unread the app itself writes: if a messenger posts one notification «10 messages», the icon shows 10, not 1.
+• If an app itself tells home screens its unread count, the icon shows it even when there are no notifications in the shade. Not every app does this.
+• «Settings → Notification counts → App info»: if the phone won't let you turn on notification access, it says there how to unlock it.
+Fixed:
+• After choosing a wallpaper, Home leads to the home screen again instead of back to the wallpaper picker.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.17.1/Blockset-0.17.1.apk" length="4511304" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="4651c70e8f8d602673675a464c4b2a37997e49cd627e607f3ea3947a124ffa4f"/>
+    </item>
+    <item>
       <title>Blockset 0.17.0</title>
       <pubDate>Sun, 06 Dec 2026 09:37:25 -0000</pubDate>
       <sparkle:version>179</sparkle:version>
