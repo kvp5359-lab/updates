@@ -3,6 +3,26 @@
   <channel>
     <title>Привычки</title>
     <item>
+      <title>Привычки 0.8.3</title>
+      <pubDate>Sun, 06 Dec 2026 07:32:54 -0000</pubDate>
+      <sparkle:version>94</sparkle:version>
+      <sparkle:shortVersionString>0.8.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.8.3 · 2026-12-06
+Добавлено:
+• Сводка дня: уведомление в выбранное время — что на сегодня, что просрочено и какие привычки остались. Включить — в Настройках, «Сводка дня».
+Изменено:
+• Несделанные задачи прошлых дней больше не переезжают молча на сегодня: они стоят сверху на «Сегодня» в группе «Просрочено», с красной пометкой и датой. В виджете — тоже.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.8.3 · 2026-12-06
+Added:
+• Daily brief: a notification at a time you choose — what's on today, what's overdue and which habits are left. Turn it on in Settings, “Daily brief”.
+Changed:
+• Unfinished tasks of past days no longer move to today silently: they sit on top of Today under “Overdue”, with a red mark and their date. In the widget too.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/habit-app-android-0.8.3/habit-app-0.8.3.apk" length="61695024" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="b0490325aeeab79f027cf69a24ab76c00b99257de55618e1c208150f73844fda"/>
+    </item>
+    <item>
       <title>Привычки 0.8.2</title>
       <pubDate>Sat, 05 Dec 2026 10:13:56 -0000</pubDate>
       <sparkle:version>92</sparkle:version>
