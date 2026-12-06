@@ -3,6 +3,34 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.17.0</title>
+      <pubDate>Sun, 06 Dec 2026 09:37:25 -0000</pubDate>
+      <sparkle:version>179</sparkle:version>
+      <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.17.0 · 2026-12-06
+Добавлено:
+• При первом запуске Blockset предлагает стать главным экраном телефона.
+• «Настройки → Главный экран телефона» открывает выбор главного экрана в настройках телефона. Если ты дважды отказался от вопроса, «Сделать главным экраном» тоже ведёт туда.
+Изменено:
+• Настройки, листы правки и меню теперь в одном тёплом нейтральном стиле на любом телефоне — не перекрашиваются под обои и цвет системы. Светлые или тёмные — как тема телефона. Главный экран и цвета «из обоев» в оформлении — как были.
+• В настройках блока фон и значки выбираются отдельно: «Фон» — как в режиме, без фона или свой, «Значки» — как в режиме или свои. Например, серые значки только в одном блоке, а фон — общий для режима. Блоки, где был выбран «Свой» вид, выглядят как раньше.
+Исправлено:
+• Выбранная форма значков снова хорошо видна, когда в системе выбран чёрный цвет оформления.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.17.0 · 2026-12-06
+Added:
+• On its first start Blockset offers to become the phone's home screen.
+• «Settings → Phone's home screen» opens the phone's own choice of the home app. If you refused the question twice, «Make it the home screen» leads there too.
+Changed:
+• Settings, edit sheets and menus now look the same on every phone, in one warm neutral style — no longer recolored by the wallpaper or system colors. Light or dark as the phone's theme. The home screen and «from the wallpaper» colors stay as they were.
+• A block's background and icons are chosen apart: «Background» — the mode's, none or its own; «Icons» — the mode's or its own. For example, gray icons in one block only with the mode's background. Blocks with the «Own» look stay as they were.
+Fixed:
+• The chosen icon shape is easy to see again with a black system accent color.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.17.0/Blockset-0.17.0.apk" length="4511100" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="a54d12835953852905eccb5f50be23ed0f6c8fa776adcf1fea96f53d97da56cd"/>
+    </item>
+    <item>
       <title>Blockset 0.16.0</title>
       <pubDate>Sun, 06 Dec 2026 08:28:17 -0000</pubDate>
       <sparkle:version>175</sparkle:version>
