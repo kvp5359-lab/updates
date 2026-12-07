@@ -3,6 +3,22 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.23</title>
+      <pubDate>Mon, 07 Dec 2026 21:15:31 -0000</pubDate>
+      <sparkle:version>355</sparkle:version>
+      <sparkle:shortVersionString>0.7.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.23 · 2026-12-07
+Исправлено:
+• Приложение снова открывается: версии 0.7.21 и 0.7.22 закрывались сразу при запуске.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.23 · 2026-12-07
+Fixed:
+• The app opens again: versions 0.7.21 and 0.7.22 closed right at start.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.23/LanguageApp-0.7.23.apk" length="83148754" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="f08078e50776bab01fb2f5256cab7592cce7aa1ba9eeb326a69b46a660e73cc4"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.22</title>
       <pubDate>Mon, 07 Dec 2026 21:05:36 -0000</pubDate>
       <sparkle:version>353</sparkle:version>
