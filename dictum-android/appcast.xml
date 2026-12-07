@@ -3,6 +3,26 @@
   <channel>
     <title>Dictum</title>
     <item>
+      <title>Dictum 0.3.0</title>
+      <pubDate>Mon, 07 Dec 2026 18:57:49 -0000</pubDate>
+      <sparkle:version>386</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.3.0 · 2026-12-07
+Добавлено:
+• Запись разговора можно отправить на одном языке: в меню записи «Поделиться записью…» выбери оба языка, только язык собеседника или только свой, а потом скопировать, отправить текстом или файлом.
+Исправлено:
+• Последнее слово перед остановкой больше не теряется: раньше Dictum Cloud и Soniox иногда не распознавали слово, сказанное прямо перед нажатием «остановить».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.3.0 · 2026-12-07
+Added:
+• Share a conversation in one language: in a recording's menu, «Share recording…» — both languages, only theirs or only yours; copy it, send it as text or as a file.
+Fixed:
+• The last word before you stop is no longer lost: Dictum Cloud and Soniox sometimes dropped a word said right before «stop».
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/dictum-android-0.3.0/Dictum-0.3.0.apk" length="55458401" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="35952c0345874c2cff91736d30dc16965a296619a3b2a2f4ba6b8e107fb20f95"/>
+    </item>
+    <item>
       <title>Dictum 0.2.0</title>
       <pubDate>Sat, 14 Nov 2026 16:02:51 -0000</pubDate>
       <sparkle:version>368</sparkle:version>
