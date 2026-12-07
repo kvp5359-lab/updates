@@ -3,6 +3,32 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.20</title>
+      <pubDate>Mon, 07 Dec 2026 19:14:46 -0000</pubDate>
+      <sparkle:version>347</sparkle:version>
+      <sparkle:shortVersionString>0.7.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.20 · 2026-12-07
+Добавлено:
+• Несколько изучаемых языков: у каждого свои слова, книги, уровень, план дня и «Тема сейчас». Переключить язык — нажать на флаг на «Сегодня»; у прежнего языка ничего не пропадает.
+Изменено:
+• «Сгенерировать текст»: текст от нейросети открывается уже разобранным — перевод слов, выражений и предложений готов сразу, и при чтении нейросеть больше не тратится.
+Исправлено:
+• «Скажи фразу»: при своём числе фраз до 50 раунд начинается — ответ нейросети больше не обрывается на середине.
+• «Громкость оригинала» меняется у той записи, что звучит, и не теряется, если выбрана в первую секунду.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.20 · 2026-12-07
+Added:
+• Several languages to learn: each has its own words, books, level, day plan and «Topic now». Switch by tapping the flag on «Today»; nothing of the other language is lost.
+Changed:
+• «Generate a text»: a text from the AI opens already broken down — words, phrases and sentences translated at once, and reading it no longer spends the AI.
+Fixed:
+• «Say the phrase»: with your own number up to 50 the round starts — the AI's answer is no longer cut in the middle.
+• «Original's volume» changes on the recording that plays and isn't lost when chosen in its first second.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.20/LanguageApp-0.7.20.apk" length="82817307" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="41b94af57deeb00d4ae57f105b41cf2f7033dc60a6a3265299d0b5d0c8a1672d"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.19</title>
       <pubDate>Sun, 06 Dec 2026 21:21:35 -0000</pubDate>
       <sparkle:version>340</sparkle:version>
