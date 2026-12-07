@@ -3,6 +3,22 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.17.4</title>
+      <pubDate>Mon, 07 Dec 2026 13:25:27 -0000</pubDate>
+      <sparkle:version>191</sparkle:version>
+      <sparkle:shortVersionString>0.17.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.17.4 · 2026-12-07
+Изменено:
+• Приложение с другого телефона, которого здесь ещё нет, по нажатию открывается в том магазине, откуда его ставили (F-Droid, RuStore, Galaxy Store и другие), если этот магазин есть на телефоне. Раньше всегда открывался Google Play.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.17.4 · 2026-12-07
+Changed:
+• An app from another phone that isn't on this one yet opens in the store it was installed from (F-Droid, RuStore, Galaxy Store and others), if that store is on the phone. Before, it was always Google Play.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.17.4/Blockset-0.17.4.apk" length="4544072" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="43c0cc81fd87256670a0adfcb5043a510f74cfc5727a4aa8c88346432cf11e75"/>
+    </item>
+    <item>
       <title>Blockset 0.17.3</title>
       <pubDate>Sun, 06 Dec 2026 20:57:49 -0000</pubDate>
       <sparkle:version>189</sparkle:version>
