@@ -3,6 +3,24 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.21</title>
+      <pubDate>Mon, 07 Dec 2026 20:52:34 -0000</pubDate>
+      <sparkle:version>350</sparkle:version>
+      <sparkle:shortVersionString>0.7.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.21 · 2026-12-07
+Добавлено:
+• «Поделиться»: книгу с готовым разбором, тему (только слова или вместе с книгами), список слов, шаги «Слушать текст» и план дня можно отправить файлом — почтой, в мессенджере, через AirDrop. Получатель открывает файл, и всё появляется у него; книга читается сразу, без нейросети.
+• Друзья: «Ещё» → «Друзья» — позови друга по почте его аккаунта kvp. Друзьям «Поделиться» отправляет посылку прямо в приложение: у них она появляется во «Входящих» на «Сегодня» и приходит уведомлением. Подписка не нужна.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.21 · 2026-12-07
+Added:
+• «Share»: a book with its breakdown, a topic (words only or with its books), a list of words, «Listen to the text» steps and the day plan go as a file — by mail, a messenger or AirDrop. The receiver opens it and has it all; the book reads at once, with no AI.
+• Friends: «More» → «Friends» — invite a friend by the email of their kvp account. To friends «Share» sends a parcel right into the app: it shows in their «Inbox» on «Today» and comes as a notification. No subscription needed.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.21/LanguageApp-0.7.21.apk" length="83066830" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="9397dd7396affe2a73d5eb60b2c2d8549d42549a2ffe589dee63ccf16f9834db"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.20</title>
       <pubDate>Mon, 07 Dec 2026 19:14:46 -0000</pubDate>
       <sparkle:version>347</sparkle:version>
