@@ -3,6 +3,17 @@
   <channel>
     <title>Dictum</title>
     <item>
+      <title>Dictum 0.10.3</title>
+      <pubDate>Mon, 07 Dec 2026 18:07:31 -0000</pubDate>
+      <sparkle:version>385</sparkle:version>
+      <sparkle:shortVersionString>0.10.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px;color:#222}@media(prefers-color-scheme:dark){body{color:#ddd;background:transparent}}h2{font-size:15px;margin:14px 0 4px}h3{font-size:13px;margin:10px 0 2px;color:#888}ul{margin:2px 0 0 18px;padding:0}li{margin:2px 0}</style><h2>Версия 0.10.3 · 2026-12-07</h2><h3>Исправлено</h3><ul><li>Последнее слово перед остановкой больше не теряется: раньше Dictum Cloud и Soniox иногда не распознавали слово, сказанное прямо перед нажатием «остановить».</li><li>Диктовка больше не выполняет просьбы из предыдущей диктовки: если ты только что надиктовал указание для другой нейросети («ответь в двух частях», «переведи на испанский»), следующая диктовка оформляется как обычно, без чужих оценок и переводов.</li><li>Если выбранный микрофон не даёт звук (наушники не успели подключиться или отключены), Dictum сам переходит на встроенный микрофон Mac и продолжает запись, а не отменяет её. Устройству, которое macOS переключила прямо во время записи, теперь даётся время заработать.</li></ul>
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/dictum-0.10.3/Dictum-0.10.3.zip" length="18353624" type="application/octet-stream" sparkle:edSignature="fYul2EgD+P/x5jrHilVw1UaV2ab/FdFvgeWmnujgs1bb3ha5Q8quvXQQp77vLgGMND72FiZ5fo6aBOO9VNhRCw=="/>
+    </item>
+    <item>
       <title>Dictum 0.10.0</title>
       <pubDate>Mon, 16 Nov 2026 19:03:37 -0000</pubDate>
       <sparkle:version>374</sparkle:version>
