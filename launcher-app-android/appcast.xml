@@ -3,6 +3,28 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.17.5</title>
+      <pubDate>Tue, 08 Dec 2026 19:37:50 -0000</pubDate>
+      <sparkle:version>196</sparkle:version>
+      <sparkle:shortVersionString>0.17.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.17.5 · 2026-12-08
+Добавлено:
+• Готовые страницы: «Новая страница» → «Основная» (часы с календарём, список, общение, док, поиск, недавние и приложения Google) или «Минимализм» (большие часы и список приложений текстом). Приложения подбираются из тех, что есть на телефоне, дальше страницу можно менять как любую другую.
+• Можно запретить главному экрану поворачиваться: «Настройки» → «Поворот экрана». Настройка своя у каждого телефона.
+Изменено:
+• «Минимализм» в «Новой странице» теперь собирается из обычных блоков: часов и «Списка». Уже созданные страницы «Минимализм» остаются как были.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.17.5 · 2026-12-08
+Added:
+• Ready pages: «New page» → «Main» (clock with calendar, list, chats, dock, search, recent apps and Google's apps) or «Minimal» (a big clock and apps as a text list). Apps are taken from what's on the phone; then you change the page like any other.
+• You can keep the home screen from turning: «Settings» → «Screen rotation». Each phone keeps its own choice.
+Changed:
+• «Minimal» in «New page» is now made of ordinary blocks: a clock and a «List». «Minimal» pages made before stay as they were.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.17.5/Blockset-0.17.5.apk" length="4544072" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="c81a2420c7554dc8ae8702aa924ac08517dd724fe3f39c8ef1995ffeb1806b07"/>
+    </item>
+    <item>
       <title>Blockset 0.17.4</title>
       <pubDate>Mon, 07 Dec 2026 13:25:27 -0000</pubDate>
       <sparkle:version>191</sparkle:version>
