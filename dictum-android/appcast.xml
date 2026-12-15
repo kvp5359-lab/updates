@@ -3,6 +3,34 @@
   <channel>
     <title>Dictum</title>
     <item>
+      <title>Dictum 0.4.0</title>
+      <pubDate>Tue, 15 Dec 2026 13:17:38 -0000</pubDate>
+      <sparkle:version>391</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.4.0 · 2026-12-15
+Добавлено:
+• Пока идёт запись, экран не гаснет сам: текст и перевод разговора всегда перед глазами. Погасить его можно кнопкой блокировки, как обычно.
+• Плеер у записи: перемотка ползунком, время, шаг назад и вперёд на 10 секунд и скорость воспроизведения.
+• «Распознать запись заново» продолжает работать, если свернуть приложение: ход видно в уведомлении.
+Исправлено:
+• Распознавание больше не замирает посреди записи. Если оно оборвалось или перестало выдавать текст, Dictum сам запускает его заново, а когда возвращается интернет, снова переходит на облако. Перезапускать приложение не нужно.
+• Если язык собеседника выбран явно, его речь распознаётся только на этом языке: раньше испанская речь иногда превращалась в текст на другом языке, например на греческом.
+• «Распознать запись заново» сам определяет язык каждой фразы, показывает ход в процентах и работает в несколько раз быстрее. Запись, сделанную с неверно выбранным языком, теперь можно перераспознать.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.4.0 · 2026-12-15
+Added:
+• While recording, the screen doesn't turn off on its own: the conversation's text and translation stay in sight. The lock button turns it off as usual.
+• A player for recordings: a seek slider, the time, 10 seconds back and forward, and the playback speed.
+• «Recognize again» keeps going when the app is in the background: its progress is in a notification.
+Fixed:
+• Recognition no longer freezes mid-recording. If it breaks off or stops giving text, Dictum starts it again itself, and back online it returns to the cloud. No need to restart the app.
+• When the other person's language is chosen, their speech is recognized only in it: Spanish sometimes came out as another language, such as Greek.
+• «Recognize again» detects each phrase's language itself, shows its progress in percent and is several times faster. A recording made with the wrong language chosen can now be recognized again properly.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/dictum-android-0.4.0/Dictum-0.4.0.apk" length="55491217" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="6e9a4507925c3646120cbb888814a45b76676bf5f410341585a21f1f77076fa9"/>
+    </item>
+    <item>
       <title>Dictum 0.3.0</title>
       <pubDate>Mon, 07 Dec 2026 18:57:49 -0000</pubDate>
       <sparkle:version>386</sparkle:version>
