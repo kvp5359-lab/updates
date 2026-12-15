@@ -3,6 +3,82 @@
   <channel>
     <title>LanguageApp</title>
     <item>
+      <title>LanguageApp 0.7.29</title>
+      <pubDate>Tue, 15 Dec 2026 22:07:13 -0000</pubDate>
+      <sparkle:version>371</sparkle:version>
+      <sparkle:shortVersionString>0.7.29</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.29 · 2026-12-15
+Добавлено:
+• «Чтение» → меню книги или ролика → «Поговорить об этом»: партнёр обсудит с тобой прочитанное — до того места, где ты сейчас.
+• Разговор без рук: кнопка на наушниках — одно нажатие включает микрофон или отправляет ход, два — «Закончить»; короткий сигнал говорит, что сработало.
+• Ярлык «Поговорить» на значке приложения (долгое нажатие) и напоминание о разговоре в плане дня — «Партнёр ждёт», если разговор сегодня ещё не был.
+• «Разговор»: партнёр помнит прошлый раз — начинает с того, о чём вы говорили или с твоих планов, возвращает новые слова и даёт повод сказать верно то, в чём ты часто ошибаешься.
+• Частая ошибка уходит из памяти, когда ты два разговора подряд говоришь верно; в разборе видно «Получилось правильно», в списке ошибок — «уже верно: 1 из 2».
+• «Закончить» — партнёр прощается коротким итогом голосом: о чём говорили, новые слова и главная поправка. Выключается в настройках разговора («Итог голосом в конце»), «Закончить сразу» обрывает итог.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.29 · 2026-12-15
+Added:
+• «Reading» → a book's or video's menu → «Talk about it»: the partner discusses what you've read — up to where you are.
+• Hands-free talk: the headset button — one press turns the microphone on or sends your turn, two — «End»; a short beep says it worked.
+• A «Talk» shortcut on the app icon (long press) and a talk reminder in the day plan — «Your partner is waiting» if there's been no talk today.
+• «Conversation»: the partner remembers last time — opens with what you talked about or planned to do, brings back new words and gives you a chance to say right what you often get wrong.
+• A frequent mistake leaves the memory once you get it right two conversations in a row; the review shows «Got it right», the list of mistakes — «right already: 1 of 2».
+• «End» — the partner says goodbye with a short spoken wrap-up: what you talked about, new words and the main correction. Off in the conversation settings («Spoken wrap-up at the end»); «End now» cuts it short.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.29/LanguageApp-0.7.29.apk" length="83296746" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="1b2cf1042356c7e5a99d77c430fa35f04ce4656a24b429998e61ed81128b6ba4"/>
+    </item>
+    <item>
+      <title>LanguageApp 0.7.28</title>
+      <pubDate>Sun, 13 Dec 2026 16:45:38 -0000</pubDate>
+      <sparkle:version>367</sparkle:version>
+      <sparkle:shortVersionString>0.7.28</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.28 · 2026-12-13
+Исправлено:
+• «Слушать текст» с «🎙 Оригиналом»: соседние фразы звучат подряд, без рывков назад и повторов хвоста прошлой фразы.
+• Запись и аудиофайл: в строке и в шторке видно, что сейчас идёт и сколько сделано — «Распознаю», «Разбиваю на предложения», «Перевожу» с процентом; разбивка и перевод не замирают, если уйти в другое приложение.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.28 · 2026-12-13
+Fixed:
+• «Listen to the text» with «🎙 Original»: neighbouring sentences play on, no jumps back and no repeated end of the last one.
+• A recording and an audio file: the row and the notification say what runs now and how far — «Recognizing», «Splitting into sentences», «Translating» with a percent; splitting and translating no longer stop when you switch apps.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.28/LanguageApp-0.7.28.apk" length="83214830" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="ef9358e5c0aeaf8090e867f006f3724938659ebb5e1f3b715987a0c02982e635"/>
+    </item>
+    <item>
+      <title>LanguageApp 0.7.27</title>
+      <pubDate>Sun, 13 Dec 2026 16:25:26 -0000</pubDate>
+      <sparkle:version>365</sparkle:version>
+      <sparkle:shortVersionString>0.7.27</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.27 · 2026-12-13
+Изменено:
+• «Аудиофайл» по подписке распознаётся файлом целиком: текст готов через минуту-две даже для часовой записи, а не за столько же времени, сколько она длится.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.27 · 2026-12-13
+Changed:
+• «Audio file» with the subscription is recognized as a whole file: the text is ready in a minute or two even for an hour-long recording, not in as long as it lasts.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.27/LanguageApp-0.7.27.apk" length="83214826" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="3bb173c7466391aee2762de283ffd59f1f0b37a3f9748f22535bf4100218fb74"/>
+    </item>
+    <item>
+      <title>LanguageApp 0.7.26</title>
+      <pubDate>Sun, 13 Dec 2026 16:05:05 -0000</pubDate>
+      <sparkle:version>362</sparkle:version>
+      <sparkle:shortVersionString>0.7.26</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.26 · 2026-12-13
+Исправлено:
+• «Аудиофайл»: распознавание больше не останавливается, если уйти в другое приложение, — в шторке видно «Распознаю «…»: 3 из 12 мин · 25%», а в строке записи — процент.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.26 · 2026-12-13
+Fixed:
+• «Audio file»: recognizing no longer stops when you switch to another app — the notification shows «Recognizing «…»: 3 of 12 min · 25%», and the recording's row its percent.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/languageapp-android-0.7.26/LanguageApp-0.7.26.apk" length="83198446" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="28c3b3ef2ba222c6be3c2f0b9a45df925faee9fd4b844c805cfb91dc6915d9da"/>
+    </item>
+    <item>
       <title>LanguageApp 0.7.25</title>
       <pubDate>Sun, 13 Dec 2026 15:40:21 -0000</pubDate>
       <sparkle:version>360</sparkle:version>
