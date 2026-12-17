@@ -3,6 +3,36 @@
   <channel>
     <title>Dictum</title>
     <item>
+      <title>Dictum 0.5.0</title>
+      <pubDate>Thu, 17 Dec 2026 20:08:39 -0000</pubDate>
+      <sparkle:version>393</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.5.0 · 2026-12-17
+Добавлено:
+• Записи сами получают название по содержанию, например «Аренда квартиры в Валенсии», вместо даты и времени. Нужен ИИ (Dictum Cloud или свой ключ) и запись длиннее 30 секунд; название, данное вручную, не меняется.
+• Размер текста меняется прямо во время записи кнопками «A−» и «A+» вверху экрана и запоминается.
+• Новую запись можно начать прямо со списка записей: кнопка «Новая запись».
+• Не гаснущий во время записи экран можно выключить: Настройки → Разговор → «Экран не гаснет во время записи».
+Изменено:
+• Кнопка остановки записи стала неброской, серой и поменьше: окружающие меньше обращают на неё внимание.
+Исправлено:
+• Если промотать текст разговора вверх, он больше не уезжает сам вниз с каждой новой фразой. Вернуться к последним фразам — кнопка «К новому».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.5.0 · 2026-12-17
+Added:
+• Recordings name themselves by what was said, such as «Renting a flat in Valencia», instead of the date and time. Needs the AI (Dictum Cloud or your own key) and a recording over 30 seconds; a name given by hand stays.
+• The text's size changes right while recording with «A−» and «A+» at the top of the screen, and is remembered.
+• Start a new recording right from the list of recordings: the «New recording» button.
+• The screen staying on while recording can be turned off: Settings → Conversation → «Screen stays on while recording».
+Changed:
+• The stop button is quiet now, grey and smaller: people around notice it less.
+Fixed:
+• Scrolled the conversation up, the text no longer jumps down with each new phrase. Back to the latest phrases — the «To new» button.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/dictum-android-0.5.0/Dictum-0.5.0.apk" length="55540369" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="cd7f22606de0fee31a97daa373ed8251ee0ea54f93112eb926c224b046fb7f67"/>
+    </item>
+    <item>
       <title>Dictum 0.4.0</title>
       <pubDate>Tue, 15 Dec 2026 13:17:38 -0000</pubDate>
       <sparkle:version>391</sparkle:version>
