@@ -3,6 +3,22 @@
   <channel>
     <title>Dictum</title>
     <item>
+      <title>Dictum 0.5.1</title>
+      <pubDate>Thu, 17 Dec 2026 20:38:10 -0000</pubDate>
+      <sparkle:version>395</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.5.1 · 2026-12-17
+Изменено:
+• Твоя фраза в разговоре больше не всплывает сама крупной карточкой. Чтобы показать её собеседнику крупно, нажми значок в правом верхнем углу её пузыря. После кнопки «Ответить» карточка появляется, как раньше.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.5.1 · 2026-12-17
+Changed:
+• Your phrase in a conversation no longer pops up as a big card by itself. To show it big to the other person, tap the icon in its bubble's top right corner. After «Reply» the card shows as before.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/dictum-android-0.5.1/Dictum-0.5.1.apk" length="55540369" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="3d118300210392941250ca6ef91574b79f8d7f37ace7bed6276f8c03ffbfd384"/>
+    </item>
+    <item>
       <title>Dictum 0.5.0</title>
       <pubDate>Thu, 17 Dec 2026 20:08:39 -0000</pubDate>
       <sparkle:version>393</sparkle:version>
