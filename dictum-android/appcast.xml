@@ -3,6 +3,22 @@
   <channel>
     <title>Dictum</title>
     <item>
+      <title>Dictum 0.6.0</title>
+      <pubDate>Thu, 17 Dec 2026 21:25:39 -0000</pubDate>
+      <sparkle:version>399</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.6.0 · 2026-12-17
+Добавлено:
+• Кнопка «Итог» в разговоре: нейросеть коротко подытоживает всё, что сказано после прошлого итога, — договорённости, цифры, даты, а отдельно то, что спрашивают у тебя. Итог появляется жёлтым облачком прямо в ленте и сохраняется в записи. Кроме кнопки, итог приходит и сам, когда закончилась часть разговора; выключить — Настройки → Разговор.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.6.0 · 2026-12-17
+Added:
+• The «Summary» button in a conversation: the AI briefly sums up everything said since the last summary — agreements, numbers, dates, and separately what you are asked. It shows as a yellow bubble right in the feed and is kept in the recording. Besides the button, a summary also comes by itself when a part of the conversation ends; turn it off in Settings → Conversation.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/dictum-android-0.6.0/Dictum-0.6.0.apk" length="55605905" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="dba76936fe37a665a1ed7e750e4b3249dc90872595d3b7bf73546d770cb9d82d"/>
+    </item>
+    <item>
       <title>Dictum 0.5.1</title>
       <pubDate>Thu, 17 Dec 2026 20:38:10 -0000</pubDate>
       <sparkle:version>395</sparkle:version>
