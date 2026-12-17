@@ -3,6 +3,38 @@
   <channel>
     <title>Dictum</title>
     <item>
+      <title>Dictum 0.6.3</title>
+      <pubDate>Thu, 17 Dec 2026 22:19:50 -0000</pubDate>
+      <sparkle:version>405</sparkle:version>
+      <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.6.3 · 2026-12-17
+Изменено:
+• Итоги разговора приходят ещё чаще: «редко» — после 20 слов, «обычно» — после 12, «часто» — после 6, если часть разговора закончилась; и в любом случае не реже раза в 2 минуты, минуту или полминуты.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.6.3 · 2026-12-17
+Changed:
+• Conversation summaries come even more often: «rarely» after 20 words, «normally» after 12, «often» after 6, when a part of the conversation has ended; and at least every 2 minutes, a minute or half a minute anyway.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/dictum-android-0.6.3/Dictum-0.6.3.apk" length="55605905" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="be648d8129913724505c99d29ccc66ec29a0f9e640806dd0fde578f657f0fac9"/>
+    </item>
+    <item>
+      <title>Dictum 0.6.2</title>
+      <pubDate>Thu, 17 Dec 2026 22:17:44 -0000</pubDate>
+      <sparkle:version>403</sparkle:version>
+      <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.6.2 · 2026-12-17
+Изменено:
+• Итоги разговора приходят сами заметно чаще, а частоту можно выбрать: Настройки → Разговор → «Итоги разговора сами» — выключено, редко, обычно или часто.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.6.2 · 2026-12-17
+Changed:
+• Conversation summaries come by themselves noticeably more often, and you choose how often: Settings → Conversation → «Summaries by themselves» — off, rarely, normally or often.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/dictum-android-0.6.2/Dictum-0.6.2.apk" length="55605905" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="f01a24b51457610d2ce9052ae5016d2804be812ea5af98d9965d5fec5629bf16"/>
+    </item>
+    <item>
       <title>Dictum 0.6.1</title>
       <pubDate>Thu, 17 Dec 2026 21:41:59 -0000</pubDate>
       <sparkle:version>401</sparkle:version>
