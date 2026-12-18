@@ -3,6 +3,30 @@
   <channel>
     <title>Волейбол</title>
     <item>
+      <title>Волейбол 0.4.3</title>
+      <pubDate>Fri, 18 Dec 2026 18:29:23 -0000</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.4.3 · 2026-12-18
+Изменено:
+• Если имя игрока начинается с цифр (номер на майке — «21», «7 Петя»), в кружке-аватарке показывается этот номер, а не первая буква.
+• Счёт матча — крупными цифрами цвета своих команд, на отдельной плашке: видно с площадки. Когда телефон стоит вертикально, «Отменить» и «Поменять стороны» — круглые кнопки по бокам от счёта, отдельной строки под ним больше нет.
+• Очки игрока на карточке — крупным бейджем цвета его команды, видно издалека. В баскетболе — очки за всю игру.
+Добавлено:
+• Секундомер в баскетболе — для ориентира, вверху экрана счёта: нажми — пошёл, ещё раз — пауза, удержи — сброс на ноль. С новой четвертью время начинается заново.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.4.3 · 2026-12-18
+Changed:
+• If a player's name starts with digits (a jersey number — "21", "7 Pete"), the avatar circle shows that number instead of the first letter.
+• The match score is in big digits in each team's colour, on its own plate: readable from the court. Held upright, "Undo" and "Swap sides" are round buttons on either side of the score, with no extra row under it.
+• A player's points on their card are a big badge in the team's colour, easy to see from afar. In basketball — points of the whole game.
+Added:
+• A game clock in basketball, as a guide, at the top of the score screen: tap to start, again to pause, hold to reset. Each new quarter starts from zero.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/volleyball-android-0.4.3/Volleyball-0.4.3.apk" length="22162372" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="53b272ebaf290cb6b3a5ccd69850872e388dcf62a180e225b66ac62f74343dd2"/>
+    </item>
+    <item>
       <title>Волейбол 0.4.2</title>
       <pubDate>Fri, 18 Dec 2026 18:05:55 -0000</pubDate>
       <sparkle:version>44</sparkle:version>
