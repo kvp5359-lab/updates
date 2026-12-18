@@ -3,6 +3,30 @@
   <channel>
     <title>Волейбол</title>
     <item>
+      <title>Волейбол 0.4.4</title>
+      <pubDate>Fri, 18 Dec 2026 18:46:58 -0000</pubDate>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>0.4.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.4.4 · 2026-12-18
+Изменено:
+• Очки игрока на карточке — аккуратным прямоугольным бейджем на бледном фоне цвета команды, а не ярким кругом.
+• Экран счёта при вертикальном телефоне стал симметричным: ход игры (четверть, сеты, последнее действие) — второй строкой вверху, название нижней команды — слева, над её кнопками; двоеточие в счёте — ровно посередине цифр.
+• Секундомер баскетбола — прямо под счётом, на той же плашке.
+Добавлено:
+• Нажми на цифру счёта команды — очко ей (в баскетболе — выбор +1, +2, +3).
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.4.4 · 2026-12-18
+Changed:
+• A player's points on their card are a neat rectangular badge on a pale team-coloured background instead of a bright circle.
+• The upright score screen is symmetric: how the game stands (quarter, sets, last action) is the second line at the top, the bottom team's name is on the left over its buttons, and the score's colon sits in the middle of the digits.
+• The basketball clock is right under the score, on the same plate.
+Added:
+• Tap a team's score to give it a point (in basketball — pick +1, +2 or +3).
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/volleyball-android-0.4.4/Volleyball-0.4.4.apk" length="22162372" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="6bacf11e287f13c28605fc752f1ed86f9988daea26711357252ded59feef8cd3"/>
+    </item>
+    <item>
       <title>Волейбол 0.4.3</title>
       <pubDate>Fri, 18 Dec 2026 18:29:23 -0000</pubDate>
       <sparkle:version>49</sparkle:version>
