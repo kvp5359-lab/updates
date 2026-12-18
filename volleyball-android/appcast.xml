@@ -3,6 +3,32 @@
   <channel>
     <title>Волейбол</title>
     <item>
+      <title>Волейбол 0.4.2</title>
+      <pubDate>Fri, 18 Dec 2026 18:05:55 -0000</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.4.2 · 2026-12-18
+Изменено:
+• Баскетбол: нажал на игрока или «+ Команде» — выбираешь +1, +2 или +3 крупными кнопками. Так считаются и очки, и попадания: трёхочковый — это три очка, но одно попадание.
+• Баскетбол по умолчанию играется по четвертям (4, можно 6 или любое число); «до очков» и «на время» — в формате матча.
+Добавлено:
+• Фолы в баскетболе: кнопка «Фол» под командой или «Фол» в меню игрока (удержать). На карточке видно, сколько фолов у игрока; на пятом приложение подскажет посадить его на скамейку, а с пятого командного фола в четверти напомнит про штрафные.
+• Переименовать игрока прямо во время матча: удержи его — «Переименовать».
+• В статистике баскетбола — попадания, фолы и сыгранные четверти; под именем — попадания по 1, 2 и 3 очка и победы.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.4.2 · 2026-12-18
+Changed:
+• Basketball: tap a player or "+ Team" and pick +1, +2 or +3 with big buttons. Points and baskets are both counted: a three is three points but one basket.
+• Basketball is played in quarters by default (4, or 6, or any number); "to points" and "on time" are in the match format.
+Added:
+• Fouls in basketball: "Foul" under a team, or "Foul" in a player's menu (hold them). A player's card shows their fouls; at the fifth the app suggests the bench, and from a team's fifth foul in a quarter it reminds of free throws.
+• Rename a player right during a match: hold them — "Rename".
+• Basketball stats show baskets, fouls and quarters played; under the name — baskets of 1, 2 and 3 points and wins.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/volleyball-android-0.4.2/Volleyball-0.4.2.apk" length="22096808" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="afa7e6ab4110010cdb76d9970577c0939b1ed6ae71f43e82db9daf3506dc9de5"/>
+    </item>
+    <item>
       <title>Волейбол 0.4.1</title>
       <pubDate>Fri, 18 Dec 2026 17:51:47 -0000</pubDate>
       <sparkle:version>42</sparkle:version>
