@@ -3,6 +3,28 @@
   <channel>
     <title>Волейбол</title>
     <item>
+      <title>Волейбол 0.4.1</title>
+      <pubDate>Fri, 18 Dec 2026 17:51:47 -0000</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.4.1 · 2026-12-18
+Добавлено:
+• Матч можно начать с любым составом, даже если в команде пока никого: игроков добавишь по ходу игры.
+• Добавить игрока прямо во время матча: кнопка с человечком рядом с названием команды — любой из компании или новый, просто введи имя. Новый сразу на площадке и в списке игрового дня.
+• То же при создании матча: кнопка с человечком рядом с «Случайно» — выбрать из компании или ввести имя нового и сразу поставить в команду.
+• Скамейка и «На скамейку» теперь и в волейболе: кто сел — рядом с названием своей команды, нажми — вернётся на площадку.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.4.1 · 2026-12-18
+Added:
+• A match can start with any line-up, even an empty team: add players as the game goes.
+• Add a player right during a match: the person button next to the team's name — anyone of the group or a new one, just type the name. They go on court and onto the game day's list.
+• The same when creating a match: the person button next to "Random" — pick someone of the group or type a new name and put them straight into a team.
+• The bench and "To the bench" in volleyball too: who sits is shown next to their team's name, tap to send them back on court.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/volleyball-android-0.4.1/Volleyball-0.4.1.apk" length="22031124" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="0e19a08d9e4e638ccecbe744769483105cd646b83d3986749d2a1e441c4ea4ec"/>
+    </item>
+    <item>
       <title>Волейбол 0.4.0</title>
       <pubDate>Fri, 18 Dec 2026 17:25:26 -0000</pubDate>
       <sparkle:version>39</sparkle:version>
