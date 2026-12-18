@@ -3,6 +3,26 @@
   <channel>
     <title>Волейбол</title>
     <item>
+      <title>Волейбол 0.4.5</title>
+      <pubDate>Fri, 18 Dec 2026 19:04:05 -0000</pubDate>
+      <sparkle:version>55</sparkle:version>
+      <sparkle:shortVersionString>0.4.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.4.5 · 2026-12-18
+Изменено:
+• Баскетбол: под командами больше нет кнопок «+ Команде» и «Фол» — стало просторнее. Очки или фол команде — нажатием на её цифру счёта.
+• Секундомер баскетбола снова вверху экрана.
+• Когда телефон вертикально, цветная полоса обеих команд — слева, а между командами и счётом больше воздуха, если экран позволяет.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.4.5 · 2026-12-18
+Changed:
+• Basketball: no more "+ Team" and "Foul" buttons under the teams — more room. Points or a foul for a team are a tap on its score.
+• The basketball clock is back at the top of the screen.
+• Held upright, both teams' colour strips are on the left, with more room between the teams and the score when the screen allows.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/volleyball-android-0.4.5/Volleyball-0.4.5.apk" length="22162372" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="b46b424fce8a926f53e83a56b2386cbd22063835a48ba028363fdde6b22aa778"/>
+    </item>
+    <item>
       <title>Волейбол 0.4.4</title>
       <pubDate>Fri, 18 Dec 2026 18:46:58 -0000</pubDate>
       <sparkle:version>52</sparkle:version>
