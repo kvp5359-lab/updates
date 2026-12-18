@@ -3,6 +3,30 @@
   <channel>
     <title>Волейбол</title>
     <item>
+      <title>Волейбол 0.4.0</title>
+      <pubDate>Fri, 18 Dec 2026 17:25:26 -0000</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.4.0 · 2026-12-18
+Добавлено:
+• Баскетбол. В новом матче выбери «Баскетбол»: нажал на игрока — +2, удержал — штрафной (+1) или трёхочковый (+3), внизу — очки команде без игрока. Игра до 11, 15, 21 очка, на время или по четвертям.
+• Четверти в баскетболе: сколько угодно (в детском — 6). Счёт общий на всю игру, конец четверти — кнопка «Четверть», после последней игра закончена; при ничьей — кнопка «Овертайм».
+• Быстрые замены прямо на экране счёта: под каждой командой — её скамейка, нажал на игрока — он на площадке; удержал игрока на площадке — «На скамейку»; «+ игрок» добавляет в команду любого с игрового дня.
+• Статистика баскетбола отдельно от волейбола: очки, сколько раз игрок забил штрафной, обычный бросок и трёхочковый, и сколько четвертей он был на площадке. Если в компании играют в оба, переключатель — над таблицей.
+• Часы показывают только волейбольные матчи: кнопок для баскетбола на них пока нет.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.4.0 · 2026-12-18
+Added:
+• Basketball. Pick "Basketball" for a new match: tap a player for +2, hold for a free throw (+1) or a three (+3), and the buttons below give points to a team with no player. Play to 11, 15 or 21 points, on time, or in quarters.
+• Quarters in basketball: any number of them (6 in kids' games). The score runs through the whole game, "Quarter" ends one, the game is over after the last; a tie can go to "Overtime".
+• Quick substitutions right on the score screen: each team's bench is under it — tap a player to send them on court; hold a player on court for "To the bench"; "+ player" brings anyone of the game day into the team.
+• Basketball stats are kept apart from volleyball: points, how many free throws, field goals and threes a player scored, and how many quarters they were on court. If your group plays both, the switch is above the table.
+• The watch shows volleyball matches only: it has no basketball buttons yet.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/volleyball-android-0.4.0/Volleyball-0.4.0.apk" length="22031120" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="6e2315f6d43b94879de7b014282cf45ef39a48881bce545bb96388eef465ba88"/>
+    </item>
+    <item>
       <title>Волейбол 0.3.2</title>
       <pubDate>Sun, 15 Nov 2026 18:05:11 -0000</pubDate>
       <sparkle:version>34</sparkle:version>
