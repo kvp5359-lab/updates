@@ -3,6 +3,54 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.17.7</title>
+      <pubDate>Fri, 18 Dec 2026 12:52:46 -0000</pubDate>
+      <sparkle:version>205</sparkle:version>
+      <sparkle:shortVersionString>0.17.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.17.7 · 2026-12-18
+Добавлено:
+• Режим можно сменить прямо с главного экрана: долгое нажатие на пустом месте → «Режим: …».
+• После «Скрыть» в списке приложений появляется «Отменить».
+Изменено:
+• Режимы теперь сразу на первом экране настроек. Основной режим — верхний в списке: чтобы сделать режим основным, подними его наверх стрелками.
+• Новый режим начинается с готовой страницы — «Основная» или «Минимализм» — и больше не выключает счётчики сам.
+• Названия стали понятнее: блок, где приложения видны сразу, теперь «Приложения», а «Папка» — только та, что открывается поверх экрана. Плитки «Часы» и «С календарём» объединены: календарь рядом с часами включается в настройках часов.
+• В «Оформлении» два раздела вместо четырёх: «Значки» (с размером) и «Блоки и обои».
+• В блоке «Строки» вид строки — один выбор: значки, кнопки, кнопки со значком или текст; «Раскрывать» теперь называется «Прятать». Строка, раскрытая, пока над ней несли значок, снова сворачивается, если значок положили в другое место.
+• В блоке «Строки» значки в кнопках крупнее и стоят ровно у края кнопки, а строка, которая листается, плавно уходит в градиент у края вместо резкого обрыва.
+• «Счётчики уведомлений» в настройках пишут «нужен доступ», если телефон ещё не дал разрешение.
+• Порядок и вид списка приложений меняются кнопками в самом списке — в настройках они больше не повторяются.
+Исправлено:
+• Удалённое приложение больше не остаётся бледным значком в разделе «С других телефонов».
+• Пустой блок «Строки» снова открывает выбор приложений по нажатию на «+».
+• В строке «Равномерно» кнопки разной ширины больше не прижимаются влево, когда следующая кнопка ушла на новую строку.
+• «Отменить» после удаления блока ставит его на свободное место и не сдвигает блоки, поставленные за это время.
+• Первый вход в аккаунт быстрее и бережнее к памяти телефона.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.17.7 · 2026-12-18
+Added:
+• The mode can be switched right from the home screen: long-press an empty spot → «Mode: …».
+• «Hide» in the list of apps now offers «Undo».
+Changed:
+• Modes are now on the first settings screen. The main mode is the top one: move a mode up with the arrows to make it the main one.
+• A new mode starts with a ready page — «Main» or «Minimal» — and no longer turns off the badges by itself.
+• Clearer names: the block that shows apps at once is now «Apps», and «Folder» is only the one that opens over the screen. The «Clock» and «With calendar» tiles are one: the calendar next to the clock is turned on in the clock's settings.
+• «Look» has two sections instead of four: «Icons» (with their size) and «Blocks and wallpaper».
+• In the «Rows» block, a row's look is one choice: icons, buttons, buttons with icon or text; «Expand» is now «Hide». A row opened while an icon was carried over it folds again if the icon was dropped elsewhere.
+• In the «Rows» block, icons in buttons are bigger and sit evenly at the button's edge, and a scrolling row fades out at its edge instead of being cut off.
+• «Notification badges» in the settings say «access needed» when the phone hasn't given the permission yet.
+• The order and view of the app list are changed by the list's own buttons — no longer repeated in the settings.
+Fixed:
+• An uninstalled app no longer stays as a pale icon under «From other phones».
+• An empty «Rows» block opens the app picker on «+» again.
+• In a «Spread» row, buttons of different widths no longer stick to the left when the next button moved to a new line.
+• «Undo» after removing a block puts it on a free spot and doesn't push aside blocks placed meanwhile.
+• The first sign-in is faster and easier on the phone's storage.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.17.7/Blockset-0.17.7.apk" length="4593224" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="a8822fee92504e1dc4589a1d3a711cd41f045b6c275a2d43f5802dc85b7d682d"/>
+    </item>
+    <item>
       <title>Blockset 0.17.6</title>
       <pubDate>Fri, 18 Dec 2026 10:47:18 -0000</pubDate>
       <sparkle:version>202</sparkle:version>
