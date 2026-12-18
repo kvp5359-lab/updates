@@ -3,6 +3,26 @@
   <channel>
     <title>Dictum</title>
     <item>
+      <title>Dictum 0.7.0</title>
+      <pubDate>Fri, 18 Dec 2026 09:39:59 -0000</pubDate>
+      <sparkle:version>407</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.7.0 · 2026-12-18
+Добавлено:
+• Запись можно поставить на паузу и продолжить в тот же файл: кнопка «Пауза» внизу экрана записи. На паузе звук не пишется и не распознаётся, часы стоят.
+Изменено:
+• Кнопки внизу экрана записи стали одинаковыми и выстроились по смыслу: слева «Итог», «Важно» и «Ответить», через черту — «Пауза» и «Стоп».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.7.0 · 2026-12-18
+Added:
+• Pause a recording and go on in the same file: the «Pause» button at the bottom of the recording screen. On pause nothing is written or recognized and the clock stands.
+Changed:
+• The buttons at the bottom of the recording screen look alike and are in order: «Summary», «Important» and «Reply» on the left, then «Pause» and «Stop».
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/dictum-android-0.7.0/Dictum-0.7.0.apk" length="55605909" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="cbd9b689810ac0a062d22fb96717d29f8ffb985cbf4393f99fe84c882b004963"/>
+    </item>
+    <item>
       <title>Dictum 0.6.3</title>
       <pubDate>Thu, 17 Dec 2026 22:19:50 -0000</pubDate>
       <sparkle:version>405</sparkle:version>
