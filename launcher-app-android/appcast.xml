@@ -3,6 +3,24 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.17.6</title>
+      <pubDate>Fri, 18 Dec 2026 10:47:18 -0000</pubDate>
+      <sparkle:version>202</sparkle:version>
+      <sparkle:shortVersionString>0.17.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.17.6 · 2026-12-18
+Добавлено:
+• Новый блок «Строки»: несколько строк приложений в одном блоке, у каждой строки свой вид — крупные или мелкие значки, кнопки с названием (с контуром или заливкой, со значком или без) или просто текст. У каждой строки можно выбрать выравнивание — влево или равномерно — и что делать с теми, что не помещаются: переносить на следующую строку, листать пальцем или раскрывать по нажатию на «›». Если строк больше, чем помещается в блок, блок листается. Между строками можно включить тонкие разделители. Значки можно перетаскивать внутри строки, из строки в строку и выносить из блока на экран. Добавить: долгое нажатие на пустом месте → «Добавить блок» → «Строки».
+• Клавиатуру при открытии списка приложений можно не показывать: «Настройки» → «Все приложения» → «Сразу открывать клавиатуру».
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.17.6 · 2026-12-18
+Added:
+• A new «Rows» block: several rows of apps in one block, each with its own look — big or small icons, buttons with the name (outlined or filled, with the icon or without), or plain text. Each row can be aligned left or evenly, and its extra apps can go on to the next line, scroll with a finger, or open from «›». More rows than the block fits — the block scrolls. Thin dividers between rows can be turned on. Drag icons within a row, from row to row, and out of the block onto the screen. Add it: long press an empty place → «Add block» → «Rows».
+• The keyboard can stay down when the list of apps opens: «Settings» → «All apps» → «Open the keyboard right away».
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.17.6/Blockset-0.17.6.apk" length="4576840" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="70af25245766a4add353bc784e2160ab11d429b0fd1fd9f91b18d543279a82a6"/>
+    </item>
+    <item>
       <title>Blockset 0.17.5</title>
       <pubDate>Tue, 08 Dec 2026 19:37:50 -0000</pubDate>
       <sparkle:version>196</sparkle:version>
