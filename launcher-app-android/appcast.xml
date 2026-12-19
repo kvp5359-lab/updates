@@ -3,6 +3,26 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.17.9</title>
+      <pubDate>Sat, 19 Dec 2026 21:42:06 -0000</pubDate>
+      <sparkle:version>211</sparkle:version>
+      <sparkle:shortVersionString>0.17.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.17.9 · 2026-12-19
+Изменено:
+• Наложенный сверху значок отбрасывает мягкую тень на значок под ним — как значки внахлёст в блоке.
+• Значки можно накладывать и столбиком: сверху лежит нижний, чтобы число уведомлений на каждом было видно.
+• Чтобы наложить значок, достаточно чуть надвинуть его на соседний — он сам встанет на треть поверх.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.17.9 · 2026-12-19
+Changed:
+• An icon lying over another casts a soft shadow on it, like overlapping icons in a block.
+• Icons can overlap in a column too: the lower one lies on top, so every icon's notification count stays in sight.
+• To overlap an icon, just push it a little onto its neighbour: it settles a third over it by itself.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.17.9/Blockset-0.17.9.apk" length="4593224" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="f67590a95695c13ad57bc8ac044de08604aefad35bc882e47534b9f7a3cf7b66"/>
+    </item>
+    <item>
       <title>Blockset 0.17.8</title>
       <pubDate>Sat, 19 Dec 2026 21:23:21 -0000</pubDate>
       <sparkle:version>208</sparkle:version>
