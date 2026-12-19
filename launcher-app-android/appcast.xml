@@ -3,6 +3,26 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.17.8</title>
+      <pubDate>Sat, 19 Dec 2026 21:23:21 -0000</pubDate>
+      <sparkle:version>208</sparkle:version>
+      <sparkle:shortVersionString>0.17.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.17.8 · 2026-12-19
+Добавлено:
+• Значки на экране можно накладывать друг на друга, без блока: брось приложение на край значка — оно ляжет на треть поверх него, левый значок сверху. Брошенное в середину значка, как и раньше, собирает папку.
+Изменено:
+• Блоки с приложениями теперь всегда с фоном — так блок сразу видно. Хочешь значки без фона — ставь их отдельно и накладывай друг на друга. Твои блоки без фона сами стали отдельными значками на тех же местах; если значки не помещались, блок остался, но с фоном. Часы, поиск и «Список» по-прежнему могут быть без фона.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.17.8 · 2026-12-19
+Added:
+• Icons on the screen can overlap without a block: drop an app on an icon's edge and it lies a third over it, the left icon on top. Dropped on an icon's middle, it still makes a folder.
+Changed:
+• Blocks of apps now always have a background, so a block is easy to tell. For icons without one, place them on their own and overlap them. Your blocks without a background became separate icons in the same places; where the icons didn't fit, the block stayed, now with a background. The clock, search and «List» can still go without one.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.17.8/Blockset-0.17.8.apk" length="4593224" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="9c807e0856f60bdd6f50b958201fe0928b43edc41e8ba5d3c6b87e7609008754"/>
+    </item>
+    <item>
       <title>Blockset 0.17.7</title>
       <pubDate>Fri, 18 Dec 2026 12:52:46 -0000</pubDate>
       <sparkle:version>205</sparkle:version>
