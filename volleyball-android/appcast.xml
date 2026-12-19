@@ -3,6 +3,42 @@
   <channel>
     <title>Волейбол</title>
     <item>
+      <title>Волейбол 0.4.6</title>
+      <pubDate>Sat, 19 Dec 2026 08:27:32 -0000</pubDate>
+      <sparkle:version>60</sparkle:version>
+      <sparkle:shortVersionString>0.4.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.4.6 · 2026-12-19
+Добавлено:
+• У игрока появился номер — отдельное поле рядом с именем в карточке игрока. Можно и сразу написать «21 Петя» при добавлении: 21 станет номером.
+• Что показывать в кружках игроков — номера или фото — выбирается вверху вкладки «Игроки». В баскетболе сразу номера, в волейболе — фото.
+Изменено:
+• Номера, которые были вписаны в начало имени, переехали в новое поле: «21 Arsenii» теперь игрок Arsenii с номером 21. Номер в кружке — крупнее.
+• Вкладка «Игра» в группе — лента игр по датам: «Сегодня», «Вчера» и раньше, со счётом и составами. Сверху одна кнопка «Новая игра».
+• Игровой день больше не нужно начинать и заканчивать: он заводится с первой игрой и закрывается сам на следующий день. Итоги вечера — «Итоги ›» рядом с датой.
+• Матч, который забыли закончить, подсвечен жёлтым — его можно закончить прямо из ленты.
+Исправлено:
+• Вчерашний день больше не называется «Сегодня играем», если в нём остался незаконченный матч.
+• Карточка матча с пятью и больше игроками в команде помещается на узком телефоне.
+• Баскетбол: на втором телефоне броски по 2 и 3 очка считались как 1, если они пришли, пока там стояла старая версия. После обновления приложение один раз заново скачает данные с сервера, и очки станут верными.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.4.6 · 2026-12-19
+Added:
+• A player now has a number — its own field next to the name on the player card. Typing "21 Pete" when adding a player works too: 21 becomes the number.
+• What the player circles show — numbers or photos — is chosen at the top of the "Players" tab. Basketball starts with numbers, volleyball with photos.
+Changed:
+• Numbers typed at the start of a name moved to the new field: "21 Arsenii" is now Arsenii with number 21. The number in the circle is bigger.
+• The group's "Game" tab is a feed of games by date: "Today", "Yesterday" and earlier, with scores and line-ups. One "New game" button on top.
+• No more starting and ending a game day: it begins with the first game and closes by itself the next day. The evening's results are under "Results ›" next to the date.
+• A match someone forgot to finish is highlighted in yellow and can be finished right from the feed.
+Fixed:
+• Yesterday is no longer called "Playing today" when a match in it was left unfinished.
+• A match card with five or more players a side fits a narrow phone.
+• Basketball: on a second phone 2- and 3-point baskets counted as 1 if they arrived while an older version was installed there. After this update the app downloads its data from the server once more, and the points come out right.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/volleyball-android-0.4.6/Volleyball-0.4.6.apk" length="22162372" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="ac329ee549302c07175f083655bcfdc32a95d32cfe1fbbd0f6b9eaf3466eec81"/>
+    </item>
+    <item>
       <title>Волейбол 0.4.5</title>
       <pubDate>Fri, 18 Dec 2026 19:04:05 -0000</pubDate>
       <sparkle:version>55</sparkle:version>
