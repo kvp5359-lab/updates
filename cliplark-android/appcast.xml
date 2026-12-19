@@ -3,6 +3,28 @@
   <channel>
     <title>Cliplark</title>
     <item>
+      <title>Cliplark 0.3.2</title>
+      <pubDate>Sat, 19 Dec 2026 22:51:42 -0000</pubDate>
+      <sparkle:version>175</sparkle:version>
+      <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.3.2 · 2026-12-19
+Добавлено:
+• Настройки → Синхронизация подсказывают, если Android мешает Cliplark работать в фоне: нет мобильного интернета в фоне или включён режим «Ограничено». Кнопка открывает нужный экран Android.
+Исправлено:
+• Отправленное через «Поделиться», плитку или меню текста уходит на Mac сразу, даже если Cliplark тут же закрылся: раньше на новых Android скриншот и текст ждали, пока откроешь приложение.
+• Отправка между Mac и телефоном больше не замирает на часы, пока Cliplark в фоне: раньше после долгого простоя или смены сети присланное не приходило, пока не откроешь приложение.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.3.2 · 2026-12-19
+Added:
+• Settings → Sync tell you when Android keeps Cliplark from working in the background — no mobile data in the background, or «Restricted» battery use — with a button to the right Android screen.
+Fixed:
+• What you send through Share, the tile or a text's menu reaches the Mac at once, even when Cliplark closes right away: on newer Android a screenshot or text used to wait until you opened the app.
+• Sending between the Mac and the phone no longer stalls for hours while Cliplark is in the background: after a long idle or a network change, what was sent didn't arrive until you opened the app.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/cliplark-android-0.3.2/Cliplark-0.3.2.apk" length="4204606" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="de39c3ae81039d34fb2f965e939a2298f7f63594fc8c5d7aff59d2f5879d0075"/>
+    </item>
+    <item>
       <title>Cliplark 0.3.1</title>
       <pubDate>Wed, 02 Dec 2026 12:18:19 -0000</pubDate>
       <sparkle:version>167</sparkle:version>
