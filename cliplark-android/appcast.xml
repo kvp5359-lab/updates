@@ -3,6 +3,26 @@
   <channel>
     <title>Cliplark</title>
     <item>
+      <title>Cliplark 0.4.0</title>
+      <pubDate>Sun, 20 Dec 2026 00:04:34 -0000</pubDate>
+      <sparkle:version>178</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.4.0 · 2026-12-20
+Добавлено:
+• Знакомство при первом запуске: зачем Cliplark, как копии попадают в него на Android, плитка в шторку одним нажатием, «Сохранять копии сами», вход и связь с Mac, что в настройках Android может мешать. Любой шаг можно пропустить.
+Изменено:
+• Настройки стали короче и понятнее: четыре раздела — «Android мешает» (только когда есть что исправить), «Mac и телефон», «Как копии попадают в Cliplark», «Аккаунт и приложение». Длинные пояснения открываются по нажатию.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.4.0 · 2026-12-20
+Added:
+• A first-run tour: what Cliplark is for, how copies get into it on Android, the shade tile in one tap, «Save copies on its own», signing in and linking the Mac, and what in Android's settings may be in the way. Any step can be skipped.
+Changed:
+• Settings are shorter and clearer: four sections — what Android is in the way of (only when there is something to fix), the Mac and the phone, how copies get in, the account and the app. The long explanations open on a tap.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/cliplark-android-0.4.0/Cliplark-0.4.0.apk" length="4220990" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="7aa4966481b46db636bef3a6c24f3d4165e695981e1df1f8f10408d7fd366750"/>
+    </item>
+    <item>
       <title>Cliplark 0.3.2</title>
       <pubDate>Sat, 19 Dec 2026 22:51:42 -0000</pubDate>
       <sparkle:version>175</sparkle:version>
