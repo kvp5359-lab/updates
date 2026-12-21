@@ -3,6 +3,26 @@
   <channel>
     <title>Cliplark</title>
     <item>
+      <title>Cliplark 0.4.1</title>
+      <pubDate>Mon, 21 Dec 2026 22:17:42 -0000</pubDate>
+      <sparkle:version>202</sparkle:version>
+      <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.4.1 · 2026-12-21
+Изменено:
+• «Сохранять копии сами»: мелькание при копировании стало почти незаметным — окно Cliplark больше не перекрывает экран и не перекрашивает строку состояния, а для текста закрывается сразу, как прочитало копию. Совсем без мелькания Android читать буфер не даёт.
+Исправлено:
+• Если при копировании экран был заблокирован или сверху было другое окно, невидимое окно Cliplark могло остаться висеть поверх экрана. Теперь оно закрывается само.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.4.1 · 2026-12-21
+Changed:
+• «Save copies on its own»: the blink when you copy is now barely noticeable — Cliplark's window no longer covers the screen or recolours the status bar, and for text it closes the moment it has read the copy. Android doesn't let an app read the clipboard with no blink at all.
+Fixed:
+• If the screen was locked or another window was on top when you copied, Cliplark's invisible window could stay over the screen. It now closes by itself.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/cliplark-android-0.4.1/Cliplark-0.4.1.apk" length="4221062" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="79e981fd766b8210c38aca7a0904c58c31f2d011f10e777898c82c0c6852ca3b"/>
+    </item>
+    <item>
       <title>Cliplark 0.4.0</title>
       <pubDate>Sun, 20 Dec 2026 00:04:34 -0000</pubDate>
       <sparkle:version>178</sparkle:version>
