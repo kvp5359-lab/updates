@@ -3,6 +3,19 @@
   <channel>
     <title>Cliplark</title>
     <item>
+      <title>Cliplark 0.11.0</title>
+      <pubDate>Mon, 21 Dec 2026 22:36:47 -0000</pubDate>
+      <sparkle:version>205</sparkle:version>
+      <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="ru"><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px;color:#222}@media(prefers-color-scheme:dark){body{color:#ddd;background:transparent}}h2{font-size:15px;margin:14px 0 4px}h3{font-size:13px;margin:10px 0 2px;color:#888}ul{margin:2px 0 0 18px;padding:0}li{margin:2px 0}</style><h2>Версия 0.11.0 · 2026-12-21</h2><h3>Добавлено</h3><ul><li>Три вида панели на выбор (Настройки → Основные → Панель): лента карточек — снизу, сверху или колонкой у края экрана; список как в Raycast — окном по центру, справа выбранная копия целиком, с подробностями и кнопкой «Вставить в …»; или тот же список колонкой у левого или правого края — просмотр пристраивается к ней по пробелу, ширину меняешь, потянув за край.</li><li>Предпросмотр PDF (пробел): документ целиком, страницы можно листать и увеличивать — для файлов из папок, открытых в Настройки → Хранение → «Превью файлов».</li></ul><h3>Изменено</h3><ul><li>Предпросмотр картинки крупнее: на всю высоту над панелью, по форме картинки, с тенью.</li><li>Панели висят чуть в стороне от краёв экрана, а блоки копий мельче — новый начинается после паузы больше двух минут.</li></ul>
+]]></description>
+      <description xml:lang="en"><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px;color:#222}@media(prefers-color-scheme:dark){body{color:#ddd;background:transparent}}h2{font-size:15px;margin:14px 0 4px}h3{font-size:13px;margin:10px 0 2px;color:#888}ul{margin:2px 0 0 18px;padding:0}li{margin:2px 0}</style><h2>Version 0.11.0 · 2026-12-21</h2><h3>Added</h3><ul><li>Three panel layouts to choose from (Settings → General → Panel): the row of cards — at the bottom, the top or as a column at a screen edge; a list like Raycast — a window in the center with the selected copy in full on the right, its details and a «Paste to …» button; or the same list as a column at the left or right edge — Space attaches the preview to it, drag its edge to change the width.</li><li>PDF preview (Space): the whole document, pages to scroll through and zoom — for files in folders opened in Settings → Storage → «File Previews».</li></ul><h3>Changed</h3><ul><li>A larger picture preview: the whole height above the panel, shaped like the picture, with a shadow.</li><li>Panels float slightly off the screen's edges, and blocks of copies are finer — a new one starts after a pause of more than two minutes.</li></ul>
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/cliplark-0.11.0/Cliplark-0.11.0.zip" length="6824329" type="application/octet-stream" sparkle:edSignature="AGFmtnibRNFxMOAtbveqJ6HX0WL9NMNL8La/LzdiJ4cty7VZcwlIba7feZ3RLQfuiPPs9G4B3mMty7sjteVuDg=="/>
+    </item>
+    <item>
       <title>Cliplark 0.10.0</title>
       <pubDate>Mon, 30 Nov 2026 10:43:09 -0000</pubDate>
       <sparkle:version>164</sparkle:version>
