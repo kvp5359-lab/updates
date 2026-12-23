@@ -3,6 +3,22 @@
   <channel>
     <title>Blockset</title>
     <item>
+      <title>Blockset 0.17.10</title>
+      <pubDate>Wed, 23 Dec 2026 09:57:32 -0000</pubDate>
+      <sparkle:version>213</sparkle:version>
+      <sparkle:shortVersionString>0.17.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>33</sparkle:minimumSystemVersion>
+      <description xml:lang="ru"><![CDATA[Версия 0.17.10 · 2026-12-23
+Добавлено:
+• Вибрация при листании страниц, открытии папки и запуске приложения — каждая включается отдельно: «Настройки → Жесты и вибрация». По умолчанию выключена.
+]]></description>
+      <description xml:lang="en"><![CDATA[Version 0.17.10 · 2026-12-23
+Added:
+• Vibration when swiping pages, opening a folder and opening an app — each turned on separately in «Settings → Gestures and vibration». Off by default.
+]]></description>
+      <enclosure url="https://updates.kvp-projects.com/files/launcher-app-android-0.17.10/Blockset-0.17.10.apk" length="4593224" type="application/octet-stream" sparkle:os="android" kvp:arch="arm64" kvp:sha256="d9035e2935cef152c6d16fa5cff413fa2d20b0cb7c1e58190e1588715fe5829d"/>
+    </item>
+    <item>
       <title>Blockset 0.17.9</title>
       <pubDate>Sat, 19 Dec 2026 21:42:06 -0000</pubDate>
       <sparkle:version>211</sparkle:version>
